@@ -26,6 +26,7 @@
         dynamicFavicon.type = 'image/png';
         dynamicFavicon.href = faviconData;
         document.head.appendChild(dynamicFavicon);
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
     </script>
     
     <title>NORAD Strategic Georeferenced GIS Sector Hub | OKB-1 Creative Design Bureau</title>
@@ -472,7 +473,7 @@
     </div>
 
     <footer>
-        <p>&copy; <span id="copyright-year">2026</span> OKB-1 Creative Design Bureau. All rights reserved.</p>
+        <p>&copy; <span id="copyright-year"></span> OKB-1 Creative Design Bureau. All rights reserved.</p>
     </footer>
 </div>
 
