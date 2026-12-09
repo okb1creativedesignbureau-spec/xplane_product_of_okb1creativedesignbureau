@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- SEO & Metadata -->
-    <meta name="description" content="OKB-1 Creative Design Bureau - Freeware X-Plane 12 Flight Course 737-400 liveries organized by nation: Indonesia (Batavia, AdamAir, Merpati), Post-USSR (UTair, Ukraine International), and Europe (Jet2.com, EasyJet, Condor).">
-    <meta name="keywords" content="X-Plane 12 737-400 livery, Flight Course 737-400 liveries, Batavia Air 737, AdamAir 737, Merpati 737, UTair 737, Ukraine International 737, Jet2 737, EasyJet 737, Condor 737, OKB-1">
+    <meta name="description" content="OKB-1 Creative Design Bureau - Freeware X-Plane 12 Flight Course 737-400 liveries organized by global aviation region: Asia, CIS / Post-USSR, Europe, North America, South America, Oceania, and Africa & Middle East.">
+    <meta name="keywords" content="X-Plane 12 737-400 livery, Flight Course 737-400 liveries, Asia 737 liveries, CIS 737 liveries, Europe 737 liveries, Batavia Air, UTair, Ukraine International, Jet2, EasyJet, Condor, OKB-1">
     <meta name="author" content="OKB-1 Creative Design Bureau">
     <!-- Open Graph / Social Media Preview Tags -->
-    <meta property="og:title" content="Flight Course 737-400 Liveries | OKB-1 Creative Design Bureau">
-    <meta property="og:description" content="Freeware and PWYW X-Plane 12 liveries for the Flight Course 737-400 across Indonesia, Post-USSR, and European operators.">
+    <meta property="og:title" content="Flight Course 737-400 Liveries by Region | OKB-1 Creative Design Bureau">
+    <meta property="og:description" content="Browse X-Plane 12 liveries for the Flight Course 737-400 across Asia, CIS / Post-USSR, Europe, the Americas, Oceania, and Africa & Middle East.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/FC-737-400.html">
 
@@ -29,7 +29,7 @@
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Flight Course 737-400 Liveries — OKB-1 Creative Design Bureau",
-      "description": "X-Plane 12 Flight Course 737-400 liveries organized by nation and region: Indonesia, Post-USSR, and Western Europe.",
+      "description": "X-Plane 12 Flight Course 737-400 liveries organized by global aviation region: Asia, CIS / Post-USSR, Europe, North America, South America, Oceania, and Africa & Middle East.",
       "url": "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/FC-737-400.html",
       "provider": {
         "@type": "Organization",
@@ -67,7 +67,7 @@
         }
 
         .container {
-            max-width: 900px;
+            max-width: 960px;
             margin: 0 auto;
         }
 
@@ -99,7 +99,7 @@
 
         header {
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 2.5rem;
             border-bottom: 1px solid var(--border-color);
             padding-bottom: 2rem;
         }
@@ -127,18 +127,50 @@
             margin: 0 auto;
         }
 
+        .region-nav {
+            display: flex;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .region-pill {
+            padding: 0.4rem 0.95rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background-color: var(--card-bg);
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .region-pill:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
         .section-heading {
-            font-size: 1.4rem;
+            font-size: 1.35rem;
             margin-bottom: 1.5rem;
             border-left: 3px solid var(--accent-color);
             padding-left: 0.75rem;
             letter-spacing: 0.5px;
         }
 
-        .product-grid {
+        .continent-grid {
             display: grid;
-            gap: 2rem;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
             margin-bottom: 4rem;
+        }
+
+        @media (max-width: 700px) {
+            .continent-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         .product-card {
@@ -146,6 +178,9 @@
             border: 1px solid var(--border-color);
             border-radius: 10px;
             overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
             transition: border-color 0.2s ease;
         }
 
@@ -155,7 +190,7 @@
 
         .preview-dropzone {
             width: 100%;
-            height: 270px;
+            height: 200px;
             background-color: #080c14;
             border-bottom: 1px solid var(--border-color);
             position: relative;
@@ -188,14 +223,14 @@
             background: rgba(11, 15, 25, 0.75);
             color: var(--text-primary);
             border: 1px solid var(--border-color);
-            width: 36px;
-            height: 36px;
+            width: 32px;
+            height: 32px;
             border-radius: 50%;
             cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.1rem;
+            font-size: 1rem;
             z-index: 5;
             transition: background 0.2s, border-color 0.2s;
         }
@@ -215,7 +250,7 @@
             right: 10px;
             background: rgba(11, 15, 25, 0.85);
             color: var(--text-secondary);
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             font-weight: 600;
             padding: 2px 8px;
             border-radius: 12px;
@@ -226,20 +261,20 @@
         .dropzone-text {
             text-align: center;
             color: var(--text-secondary);
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             padding: 1rem;
             pointer-events: none;
             border: 2px dashed rgba(148, 163, 184, 0.2);
             border-radius: 8px;
             width: 85%;
-            height: 80%;
+            height: 78%;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 0.4rem;
+            gap: 0.35rem;
             position: absolute;
-            top: 10%;
+            top: 11%;
             left: 7.5%;
         }
 
@@ -249,19 +284,20 @@
         }
 
         .product-header {
-            padding: 2rem;
+            padding: 1.5rem;
             border-bottom: 1px solid var(--border-color);
+            flex: 1;
         }
 
         .badge {
             display: inline-block;
             background-color: var(--accent-glow);
             color: var(--accent-color);
-            padding: 0.25rem 0.75rem;
+            padding: 0.2rem 0.65rem;
             border-radius: 20px;
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             font-weight: 600;
-            margin-bottom: 1rem;
+            margin-bottom: 0.75rem;
             border: 1px solid rgba(14, 165, 233, 0.3);
             text-transform: uppercase;
             letter-spacing: 0.5px;
@@ -280,51 +316,46 @@
         }
 
         .product-header h2 {
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+            margin-bottom: 0.4rem;
         }
 
         .airline-tags {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.5rem;
-            margin-top: 0.85rem;
+            gap: 0.4rem;
+            margin-top: 0.75rem;
         }
 
         .airline-tag {
             background-color: #080c14;
             border: 1px solid var(--border-color);
             color: var(--text-primary);
-            padding: 0.25rem 0.7rem;
+            padding: 0.2rem 0.6rem;
             border-radius: 6px;
-            font-size: 0.8rem;
+            font-size: 0.76rem;
             font-weight: 600;
         }
 
         .product-body {
-            padding: 2rem;
-        }
-
-        .product-body p {
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
+            padding: 1.25rem 1.5rem;
         }
 
         .btn-group {
             display: flex;
-            gap: 1rem;
+            gap: 0.75rem;
             flex-wrap: wrap;
         }
 
         .btn {
             display: inline-block;
-            padding: 0.75rem 1.5rem;
+            padding: 0.65rem 1.25rem;
             border-radius: 6px;
             font-weight: 600;
+            font-size: 0.9rem;
             text-decoration: none;
             text-align: center;
             flex: 1;
-            min-width: 190px;
             transition: background-color 0.2s ease, opacity 0.2s ease;
         }
 
@@ -419,108 +450,200 @@
         <p class="subtitle">X-Plane 12 Livery Collection</p>
         <h1>Flight Course 737-400 Liveries</h1>
         <p class="bio">
-            Freeware &amp; Pay-What-You-Want liveries organized by nation and operating region for the Flight Course 737-400.
+            Select a continent or aviation region below to browse all airline liveries in one continuous scroll, each labeled with its home nation.
         </p>
     </header>
 
+    <nav class="region-nav" aria-label="Continent Sections">
+        <a href="#asia" class="region-pill">1. Asia</a>
+        <a href="#cis" class="region-pill">2. CIS / Post-USSR</a>
+        <a href="#europe" class="region-pill">3. Europe</a>
+        <a href="#north-america" class="region-pill">4. North America</a>
+        <a href="#south-america" class="region-pill">5. South America</a>
+        <a href="#oceania" class="region-pill">6. Oceania</a>
+        <a href="#africa-me" class="region-pill">7. Africa &amp; Middle East</a>
+    </nav>
+
     <main>
-        <h2 class="section-heading">Liveries by Nation &amp; Region</h2>
+        <h2 class="section-heading">Select Continent / Aviation Region</h2>
 
-        <div class="product-grid">
-            <!-- 1. Indonesia -->
-            <div class="product-card" id="indonesia-liveries">
+        <div class="continent-grid">
+            <!-- 1. Asia -->
+            <div class="product-card" id="asia">
                 <div class="preview-dropzone">
-                    <button class="carousel-nav-btn prev" id="idn-prev" style="display: none;">&#10094;</button>
-                    <button class="carousel-nav-btn next" id="idn-next" style="display: none;">&#10095;</button>
-                    <div class="carousel-counter" id="idn-counter" style="display: none;">1 / 1</div>
-                    <div class="carousel-track" id="idn-track"></div>
-                    <div class="dropzone-text" id="idn-text">
-                        <span>Indonesia Operators</span>
+                    <button class="carousel-nav-btn prev" id="asia-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="asia-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="asia-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="asia-track"></div>
+                    <div class="dropzone-text" id="asia-text">
+                        <span>Asia Region</span>
                         Loading preview gallery...
                     </div>
                 </div>
                 <div class="product-header">
-                    <span class="badge badge-open">Indonesia &bull; Freeware / PWYW</span>
-                    <h2>1. Indonesia (Batavia, AdamAir, Merpati)</h2>
-                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">
-                        Classic Indonesian Boeing 737-400 operators recreated for domestic trunk and island-hopping routes across the archipelago.
+                    <span class="badge badge-open">Active &bull; 3 Airlines</span>
+                    <h2>1. Asia</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        Southeast, East, and South Asian Boeing 737-400 operators listed in one scrollable catalog with nation tags attached.
                     </p>
                     <div class="airline-tags">
-                        <span class="airline-tag">Batavia Air</span>
-                        <span class="airline-tag">Adam Air</span>
-                        <span class="airline-tag">Merpati Nusantara</span>
+                        <span class="airline-tag">Batavia Air (ID)</span>
+                        <span class="airline-tag">Adam Air (ID)</span>
+                        <span class="airline-tag">Merpati (ID)</span>
                     </div>
                 </div>
                 <div class="product-body">
-                    <p>Includes fuselage markings, registration details, and weathered surface finishes ready for X-Plane 12.</p>
                     <div class="btn-group">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Gumroad (PWYW)</a>
-                        <a href="../../indonesia_dlc/indonesia_dlc.html" class="btn btn-secondary">Fly with Indonesia DLC &rarr;</a>
+                        <a href="./asia.html" class="btn btn-primary">Open Asia Catalog &rarr;</a>
                     </div>
                 </div>
             </div>
 
-            <!-- 2. Post-USSR / Eastern Europe -->
-            <div class="product-card" id="post-ussr-liveries">
+            <!-- 2. CIS / Post-USSR -->
+            <div class="product-card" id="cis">
                 <div class="preview-dropzone">
-                    <button class="carousel-nav-btn prev" id="ussr-prev" style="display: none;">&#10094;</button>
-                    <button class="carousel-nav-btn next" id="ussr-next" style="display: none;">&#10095;</button>
-                    <div class="carousel-counter" id="ussr-counter" style="display: none;">1 / 1</div>
-                    <div class="carousel-track" id="ussr-track"></div>
-                    <div class="dropzone-text" id="ussr-text">
-                        <span>Post-USSR Operators</span>
+                    <button class="carousel-nav-btn prev" id="cis-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="cis-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="cis-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="cis-track"></div>
+                    <div class="dropzone-text" id="cis-text">
+                        <span>CIS / Post-USSR Region</span>
                         Loading preview gallery...
                     </div>
                 </div>
                 <div class="product-header">
-                    <span class="badge badge-open">Post-USSR &bull; Freeware / PWYW</span>
-                    <h2>2. Russia &amp; Ukraine (UTair, Ukraine International)</h2>
-                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">
-                        Post-Soviet Western-built narrowbody liveries tailored for regional hub and medium-haul operations across Eastern Europe and Siberia.
+                    <span class="badge badge-open">Active &bull; 2 Airlines</span>
+                    <h2>2. CIS / Post-USSR</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        Post-Soviet carriers across Russia, Ukraine, Belarus, and Central Asia gathered on one single scrollable page.
                     </p>
                     <div class="airline-tags">
-                        <span class="airline-tag">UTair</span>
-                        <span class="airline-tag">Ukraine International Airlines</span>
+                        <span class="airline-tag">UTair (RU)</span>
+                        <span class="airline-tag">Ukraine International (UA)</span>
                     </div>
                 </div>
                 <div class="product-body">
-                    <p>Authentic tailfin markings, Cyrillic/English titles, and period-accurate fleet registrations.</p>
                     <div class="btn-group">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Gumroad (PWYW)</a>
-                        <a href="../../post_ussr_dlc/post_ussr_dlc.html" class="btn btn-secondary">Fly with Post-USSR DLC &rarr;</a>
+                        <a href="./cis.html" class="btn btn-primary">Open CIS Catalog &rarr;</a>
                     </div>
                 </div>
             </div>
 
-            <!-- 3. Western Europe (UK & Germany) -->
-            <div class="product-card" id="europe-liveries">
+            <!-- 3. Europe -->
+            <div class="product-card" id="europe">
                 <div class="preview-dropzone">
                     <button class="carousel-nav-btn prev" id="eu-prev" style="display: none;">&#10094;</button>
                     <button class="carousel-nav-btn next" id="eu-next" style="display: none;">&#10095;</button>
                     <div class="carousel-counter" id="eu-counter" style="display: none;">1 / 1</div>
                     <div class="carousel-track" id="eu-track"></div>
                     <div class="dropzone-text" id="eu-text">
-                        <span>UK &amp; Germany Operators</span>
+                        <span>Europe Region</span>
                         Loading preview gallery...
                     </div>
                 </div>
                 <div class="product-header">
-                    <span class="badge badge-open">Western Europe &bull; Freeware / PWYW</span>
-                    <h2>3. United Kingdom &amp; Germany (Jet2.com, EasyJet, Condor)</h2>
-                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">
-                        European leisure and low-cost carrier schemes for high-density continental and holiday charter sectors.
+                    <span class="badge badge-open">Active &bull; 3 Airlines</span>
+                    <h2>3. Europe</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        Western, Central, and Southern European scheduled and charter airlines in one scrollable list.
                     </p>
                     <div class="airline-tags">
                         <span class="airline-tag">Jet2.com (UK)</span>
                         <span class="airline-tag">EasyJet (UK)</span>
-                        <span class="airline-tag">Condor (Germany)</span>
+                        <span class="airline-tag">Condor (DE)</span>
                     </div>
                 </div>
                 <div class="product-body">
-                    <p>Clean high-contrast fuselage stripes, accurate engine cowling colors, and crisp registration stencils.</p>
                     <div class="btn-group">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Gumroad (PWYW)</a>
-                        <a href="../../german_lost_airport/german_lost_airport.html" class="btn btn-secondary">Fly with Germany Scenery &rarr;</a>
+                        <a href="./europe.html" class="btn btn-primary">Open Europe Catalog &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. North America -->
+            <div class="product-card" id="north-america">
+                <div class="preview-dropzone">
+                    <div class="dropzone-text">
+                        <span>North America</span>
+                        Queued for future 737-400 operators
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge">Queued</span>
+                    <h2>4. North America</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        US, Canadian, and Caribbean Boeing 737-400 operators planned for upcoming paint batches.
+                    </p>
+                </div>
+                <div class="product-body">
+                    <div class="btn-group">
+                        <a href="./north-america.html" class="btn btn-secondary">North America Page</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. South America -->
+            <div class="product-card" id="south-america">
+                <div class="preview-dropzone">
+                    <div class="dropzone-text">
+                        <span>South America</span>
+                        Queued for future 737-400 operators
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge">Queued</span>
+                    <h2>5. South America</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        Latin American regional and trunk Boeing 737-400 carriers planned for future releases.
+                    </p>
+                </div>
+                <div class="product-body">
+                    <div class="btn-group">
+                        <a href="./south-america.html" class="btn btn-secondary">South America Page</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Oceania -->
+            <div class="product-card" id="oceania">
+                <div class="preview-dropzone">
+                    <div class="dropzone-text">
+                        <span>Oceania</span>
+                        Queued for future 737-400 operators
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge">Queued</span>
+                    <h2>6. Oceania</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        Australian, New Zealand, and Pacific Island Boeing 737-400 operators queued next.
+                    </p>
+                </div>
+                <div class="product-body">
+                    <div class="btn-group">
+                        <a href="./oceania.html" class="btn btn-secondary">Oceania Page</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Africa & Middle East -->
+            <div class="product-card" id="africa-me">
+                <div class="preview-dropzone">
+                    <div class="dropzone-text">
+                        <span>Africa &amp; Middle East</span>
+                        Queued for future 737-400 operators
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge">Queued</span>
+                    <h2>7. Africa &amp; Middle East</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                        African and Middle Eastern Boeing 737-400 operators planned for future expansion.
+                    </p>
+                </div>
+                <div class="product-body">
+                    <div class="btn-group">
+                        <a href="./africa-me.html" class="btn btn-secondary">Africa &amp; Middle East Page</a>
                     </div>
                 </div>
             </div>
@@ -533,7 +656,7 @@
                 <div>
                     <span class="badge">X-Plane 12 DLC</span>
                     <h3>Indonesia &amp; Post-USSR DLCs</h3>
-                    <p>Pair your Batavia, AdamAir, Merpati, UTair, and UIA flights with custom regional airports.</p>
+                    <p>Pair your Asia and CIS 737-400 flights with custom regional airports and bush airstrips.</p>
                 </div>
                 <a href="../../index.html" class="btn btn-primary">Explore Regional DLCs</a>
             </div>
@@ -664,10 +787,8 @@
         update();
     }
 
-    // Loads all 12 images across the 3 nation cards by default;
-    // split into separate roll JS files later when you want per-nation galleries.
-    initCarousel('idn', allFc737Data, 0);
-    initCarousel('ussr', allFc737Data, 700);
+    initCarousel('asia', allFc737Data, 0);
+    initCarousel('cis', allFc737Data, 700);
     initCarousel('eu', allFc737Data, 1400);
 </script>
 
