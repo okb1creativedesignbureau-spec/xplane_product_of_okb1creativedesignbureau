@@ -50,7 +50,7 @@
             --text-primary: #f8fafc;
             --text-secondary: #94a3b8;
             --border-color: #1e293b;
-            --row-height: 250px;
+            --row-height: 365px;
             --grid-gap: 1.25rem;
         }
 
@@ -184,7 +184,7 @@
             background-color: var(--card-bg);
             border: 1px solid var(--border-color);
             border-radius: 10px;
-            padding: 1.25rem;
+            overflow: hidden;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -196,6 +196,109 @@
             transform: translateY(-2px);
         }
 
+        /* Card Carousel Preview Zone */
+        .preview-dropzone {
+            width: 100%;
+            height: 155px;
+            background-color: #080c14;
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .carousel-track {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            transition: transform 0.45s ease-in-out;
+        }
+
+        .carousel-slide {
+            min-width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .carousel-nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(11, 15, 25, 0.78);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            z-index: 5;
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .carousel-nav-btn:hover {
+            background: var(--accent-color);
+            color: #0b0f19;
+            border-color: var(--accent-color);
+        }
+
+        .carousel-nav-btn.prev { left: 8px; }
+        .carousel-nav-btn.next { right: 8px; }
+
+        .carousel-counter {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            background: rgba(11, 15, 25, 0.85);
+            color: var(--text-secondary);
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 2px 7px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            z-index: 5;
+        }
+
+        .placeholder-banner {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+            padding: 1rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.78rem;
+            background: radial-gradient(circle at center, rgba(14, 165, 233, 0.08), transparent 70%);
+        }
+
+        .placeholder-banner span {
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .card-content {
+            padding: 1.15rem 1.25rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1;
+        }
+
         .badge {
             display: inline-block;
             width: fit-content;
@@ -205,7 +308,7 @@
             border-radius: 20px;
             font-size: 0.72rem;
             font-weight: 600;
-            margin-bottom: 0.65rem;
+            margin-bottom: 0.55rem;
             border: 1px solid rgba(14, 165, 233, 0.3);
             text-transform: uppercase;
             letter-spacing: 0.5px;
@@ -224,15 +327,15 @@
         }
 
         .livery-card h2 {
-            font-size: 1.12rem;
+            font-size: 1.08rem;
             margin-bottom: 0.35rem;
             line-height: 1.3;
         }
 
         .livery-card p {
             color: var(--text-secondary);
-            font-size: 0.85rem;
-            margin-bottom: 0.9rem;
+            font-size: 0.83rem;
+            margin-bottom: 0.85rem;
         }
 
         .btn {
@@ -319,32 +422,64 @@
         <div class="livery-grid-3x20" id="livery-grid">
             <!-- 1. Flight Course 737-400 -->
             <article class="livery-card" id="fc-737-400">
-                <div>
-                    <span class="badge badge-open">Available &bull; PWYW</span>
-                    <h2>1. Flight Course 737-400</h2>
-                    <p>Liveries tailored for the Flight Course 737-400 airframe in X-Plane 12.</p>
+                <div class="preview-dropzone">
+                    <button class="carousel-nav-btn prev" id="fc737-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="fc737-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="fc737-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="fc737-track"></div>
+                    <div class="placeholder-banner" id="fc737-placeholder">
+                        <span>Flight Course 737-400</span>
+                        Loading livery previews...
+                    </div>
                 </div>
-                <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get on Gumroad</a>
+                <div class="card-content">
+                    <div>
+                        <span class="badge badge-open">Available &bull; PWYW</span>
+                        <h2>1. Flight Course 737-400</h2>
+                        <p>Liveries tailored for the Flight Course 737-400 airframe in X-Plane 12.</p>
+                    </div>
+                    <a href="./FC-737-400/FC-737-400.html" class="btn btn-primary">Explore Liveries</a>
+                </div>
             </article>
 
             <!-- 2. LevelUp 737 NGX (WIP) -->
             <article class="livery-card" id="levelup-737-ngx">
-                <div>
-                    <span class="badge badge-wip">Work in Progress</span>
-                    <h2>2. LevelUp 737 NGX (WIP)</h2>
-                    <p>Active work-in-progress liveries for the LevelUp 737 NGX series in X-Plane 12.</p>
+                <div class="preview-dropzone">
+                    <button class="carousel-nav-btn prev" id="ngx-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="ngx-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="ngx-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="ngx-track"></div>
+                    <div class="placeholder-banner" id="ngx-placeholder">
+                        <span>LevelUp 737 NGX &bull; WIP</span>
+                        Paint kit alignment in progress
+                    </div>
                 </div>
-                <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Gumroad Page</a>
+                <div class="card-content">
+                    <div>
+                        <span class="badge badge-wip">Work in Progress</span>
+                        <h2>2. LevelUp 737 NGX (WIP)</h2>
+                        <p>Active work-in-progress liveries for the LevelUp 737 NGX series in X-Plane 12.</p>
+                    </div>
+                    <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Gumroad Page</a>
+                </div>
             </article>
 
             <!-- 3. Coming Soon -->
             <article class="livery-card" id="coming-soon">
-                <div>
-                    <span class="badge">Queued</span>
-                    <h2>3. Coming Soon</h2>
-                    <p>Additional X-Plane 12 aircraft models and livery sets queued next.</p>
+                <div class="preview-dropzone">
+                    <div class="placeholder-banner">
+                        <span>Coming Soon</span>
+                        Additional airframes queued next
+                    </div>
                 </div>
-                <a href="../index.html" class="btn btn-secondary">Main Hangar</a>
+                <div class="card-content">
+                    <div>
+                        <span class="badge">Queued</span>
+                        <h2>3. Coming Soon</h2>
+                        <p>Additional X-Plane 12 aircraft models and livery sets queued next.</p>
+                    </div>
+                    <a href="../index.html" class="btn btn-secondary">Main Hangar</a>
+                </div>
             </article>
         </div>
 
@@ -363,6 +498,99 @@
 
 <script>
     document.getElementById('copyright-year').textContent = new Date().getFullYear();
+</script>
+
+<!-- Dynamic ES Module Carousel Loader with Auto-Scroll -->
+<script type="module">
+    import { image_container as fc737Data } from './FC-737-400/all_images/livery_fc737_roll.js';
+
+    function initModelCarousel(prefix, data, staggerDelayMs = 0) {
+        if (!Array.isArray(data) || data.length === 0) return;
+
+        const track = document.getElementById(`${prefix}-track`);
+        const placeholder = document.getElementById(`${prefix}-placeholder`);
+        const prevBtn = document.getElementById(`${prefix}-prev`);
+        const nextBtn = document.getElementById(`${prefix}-next`);
+        const counter = document.getElementById(`${prefix}-counter`);
+        const dropzone = track ? track.closest('.preview-dropzone') : null;
+
+        if (!track) return;
+
+        track.innerHTML = '';
+        if (placeholder) placeholder.style.display = 'none';
+
+        data.forEach((item, idx) => {
+            const slide = document.createElement('div');
+            slide.className = 'carousel-slide';
+            const img = document.createElement('img');
+            img.src = item.url;
+            img.alt = item.name || `${prefix.toUpperCase()} Livery Preview ${idx + 1}`;
+            slide.appendChild(img);
+            track.appendChild(slide);
+        });
+
+        let currentIdx = 0;
+        const total = data.length;
+        let autoScrollTimer = null;
+        const AUTO_SCROLL_INTERVAL = 4000;
+
+        const update = () => {
+            track.style.transform = `translateX(-${currentIdx * 100}%)`;
+            if (counter) counter.textContent = `${currentIdx + 1} / ${total}`;
+        };
+
+        const goNext = () => {
+            currentIdx = (currentIdx === total - 1) ? 0 : currentIdx + 1;
+            update();
+        };
+
+        const goPrev = () => {
+            currentIdx = (currentIdx === 0) ? total - 1 : currentIdx - 1;
+            update();
+        };
+
+        const stopAutoScroll = () => {
+            if (autoScrollTimer) {
+                clearInterval(autoScrollTimer);
+                autoScrollTimer = null;
+            }
+        };
+
+        const startAutoScroll = () => {
+            if (total <= 1) return;
+            stopAutoScroll();
+            autoScrollTimer = setInterval(goNext, AUTO_SCROLL_INTERVAL);
+        };
+
+        if (total > 1 && prevBtn && nextBtn) {
+            prevBtn.style.display = 'flex';
+            nextBtn.style.display = 'flex';
+            if (counter) counter.style.display = 'block';
+
+            prevBtn.onclick = (e) => {
+                e.stopPropagation();
+                goPrev();
+                startAutoScroll();
+            };
+
+            nextBtn.onclick = (e) => {
+                e.stopPropagation();
+                goNext();
+                startAutoScroll();
+            };
+
+            if (dropzone) {
+                dropzone.addEventListener('mouseenter', stopAutoScroll);
+                dropzone.addEventListener('mouseleave', startAutoScroll);
+            }
+
+            setTimeout(startAutoScroll, staggerDelayMs);
+        }
+
+        update();
+    }
+
+    initModelCarousel('fc737', fc737Data, 0);
 </script>
 
 </body>
