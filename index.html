@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- SEO & Metadata -->
-    <meta name="description" content="OKB-1 Creative Design Bureau - High-fidelity X-Plane 12 custom sceneries, historical airport reconstructions, and precision orthophotos engineered from first-principles.">
-    <meta name="keywords" content="X-Plane 12, X-Plane scenery, custom orthophotos, Flight Simulator mods, Primorsky Krai scenery, Berlin Tempelhof, OKB-1">
+    <meta name="description" content="OKB-1 Creative Design Bureau - High-fidelity X-Plane 12 custom sceneries, historical airport reconstructions, aircraft liveries, and precision orthophotos engineered from first-principles.">
+    <meta name="keywords" content="X-Plane 12, X-Plane scenery, X-Plane aircraft liveries, custom orthophotos, Flight Simulator mods, Primorsky Krai scenery, Berlin Tempelhof, OKB-1">
     <meta name="author" content="OKB-1 Creative Design Bureau">
     <!-- Open Graph / Social Media Preview Tags -->
-    <meta property="og:title" content="OKB-1 Creative Design Bureau | X-Plane Assets & Scenery">
-    <meta property="og:description" content="High-fidelity X-Plane 12 sceneries and precision orthophotos built from authentic blueprints by an independent developer.">
+    <meta property="og:title" content="OKB-1 Creative Design Bureau | X-Plane Assets, Liveries & Scenery">
+    <meta property="og:description" content="High-fidelity X-Plane 12 sceneries, aircraft liveries, and precision orthophotos built from authentic blueprints by an independent developer.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/">
     <link rel="icon" type="image/png" href="Screenshot 2026-11-06 170055.png"> 
@@ -25,7 +25,7 @@
         document.head.appendChild(dynamicFavicon);
     </script>
 
-<!-- Replace the URL with the exact homepage URL of that sub-site -->
+  <!-- Replace the URL with the exact homepage URL of that sub-site -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -36,7 +36,7 @@
   }
   </script>
 
-  <title>OKB-1 Creative Design Bureau | X-Plane Assets & Scenery</title>
+  <title>OKB-1 Creative Design Bureau | X-Plane Assets, Liveries & Scenery</title>
   <meta property="og:site_name" content="OKB-1 Creative Design Bureau">
     
     <style>
@@ -142,7 +142,7 @@
             width: 100%;
             height: 100%;
             display: flex;
-            transition: transform 0.3s ease-in-out;
+            transition: transform 0.45s ease-in-out;
         }
 
         .carousel-slide {
@@ -473,7 +473,35 @@
                 </div>
             </div>
 
-            <!-- Tier 4: WED Developer Plugin -->
+            <!-- Tier 4: Aircraft Liveries -->
+            <div class="product-card">
+                <div class="preview-dropzone" ondragover="allowDrop(event)" ondrop="handleDrop(event, this)">
+                    <button class="carousel-nav-btn prev" id="livery-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="livery-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="livery-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="livery-track"></div>
+                    <img src="" alt="Aircraft Liveries Preview" style="display: none;">
+                    <div class="dropzone-text" id="livery-text">
+                        <span>loading images</span>
+                        loading images
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge badge-open">Freeware / PWYW</span>
+                    <h2>4. Aircraft Liveries</h2>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">
+                        Custom historical, regional, and retro paint schemes crafted for classic and modern X-Plane 12 airframes.
+                    </p>
+                </div>
+                <div class="product-body">
+                    <p>High-resolution fuselage markings, weathered panel lines, and authentic registration details available via Pay-What-You-Want.</p>
+                    <div class="btn-group">
+                        <a href="./livery/livery.html" class="btn btn-primary">Explore Liveries</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tier 5: WED Developer Plugin -->
             <div class="product-card">
                 <div class="preview-dropzone" ondragover="allowDrop(event)" ondrop="handleDrop(event, this)">
                     <button class="carousel-nav-btn prev" id="pbr-prev" style="display: none;">&#10094;</button>
@@ -488,7 +516,7 @@
                 </div>
                 <div class="product-header">
                     <span class="badge">X-Plane WED Developer Plugin</span>
-                    <h2>4. World Editor (WED) Developer Plugin</h2>
+                    <h2>5. World Editor (WED) Developer Plugin</h2>
                     <p style="color: var(--text-secondary); margin-top: 0.5rem;">
                         Developer plugin for custom material and add-on objects for your creative world (Powered by WED Engine).
                     </p>
@@ -501,7 +529,7 @@
                 </div>
             </div>
 
-            <!-- Tier 5: Free Airport Orthophotos -->
+            <!-- Tier 6: Free Airport Orthophotos -->
             <div class="product-card">
                 <div class="preview-dropzone" ondragover="allowDrop(event)" ondrop="handleDrop(event, this)">
                     <button class="carousel-nav-btn prev" id="ortho-prev" style="display: none;">&#10094;</button>
@@ -516,7 +544,7 @@
                 </div>
                 <div class="product-header">
                     <span class="badge badge-open">Open-Source</span>
-                    <h2>5. Free Orthophoto Airports</h2>
+                    <h2>6. Free Orthophoto Airports</h2>
                     <p style="color: var(--text-secondary); margin-top: 0.5rem;">
                         High-resolution uncompressed GeoTIFF layers and custom orthophoto mirrors provided freely to the community.
                     </p>
@@ -529,7 +557,7 @@
                 </div>
             </div>
 
-            <!-- Tier 6: Raw Open Source Orthophotos -->
+            <!-- Tier 7: Raw Open Source Orthophotos -->
             <div class="product-card">
                 <div class="preview-dropzone" ondragover="allowDrop(event)" ondrop="handleDrop(event, this)">
                     <button class="carousel-nav-btn prev" id="raw-ortho-prev" style="display: none;">&#10094;</button>
@@ -544,7 +572,7 @@
                 </div>
                 <div class="product-header">
                     <span class="badge badge-open">Open-Source</span>
-                    <h2>6. Raw Open Source Orthophotos</h2>
+                    <h2>7. Raw Open Source Orthophotos</h2>
                     <p style="color: var(--text-secondary); margin-top: 0.5rem;">
                         High-resolution raw GeoTIFF layers and raster images orthophoto mirrors provided freely to the community aimed for geospatial researcher, aviation historian, scenery developer and flightsim enthusiast.
                     </p>
@@ -557,7 +585,7 @@
                 </div>
             </div>
 
-            <!-- Tier 7: Georeferenced Historical Regional Orthophotos -->
+            <!-- Tier 8: Georeferenced Historical Regional Orthophotos -->
             <div class="product-card">
                 <div class="preview-dropzone" ondragover="allowDrop(event)" ondrop="handleDrop(event, this)">
                     <button class="carousel-nav-btn prev" id="georef-ortho-prev" style="display: none;">&#10094;</button>
@@ -572,7 +600,7 @@
                 </div>
                 <div class="product-header">
                     <span class="badge badge-gis">Georeferenced GIS</span>
-                    <h2>7. Georeferenced Historical Regional Orthophotos</h2>
+                    <h2>8. Georeferenced Historical Regional Orthophotos</h2>
                     <p style="color: var(--text-secondary); margin-top: 0.5rem;">
                         Manually georeferenced full-region historical aerial and satellite GeoTIFF mosaics derived from geo-agnostic USGS archival imagery (e.g., Saxony and Cold War regional coverages).
                     </p>
@@ -703,7 +731,7 @@
     }
 </script>
 
-<!-- Dynamic ES Module Roll Script Loader -->
+<!-- Dynamic ES Module Roll Script Loader with Auto-Scroll -->
 <script type="module">
     import { image_container as ussrData } from './ex-ussr_roll.js';
     import { image_container as germanyData } from './germany_lost_airport.js';
@@ -711,7 +739,7 @@
     import { image_container as pbrData } from './PBR_4K_roll.js';
     import { image_container as orthoData } from './ortho_roll.js';
 
-    function initCarousel(prefix, data) {
+    function initCarousel(prefix, data, staggerDelayMs = 0) {
         if (!data || data.length === 0) return;
 
         const track = document.getElementById(`${prefix}-track`);
@@ -719,6 +747,7 @@
         const prevBtn = document.getElementById(`${prefix}-prev`);
         const nextBtn = document.getElementById(`${prefix}-next`);
         const counter = document.getElementById(`${prefix}-counter`);
+        const dropzone = track ? track.closest('.preview-dropzone') : null;
 
         if (!track) return;
 
@@ -737,10 +766,35 @@
 
         let currentIdx = 0;
         const total = data.length;
+        let autoScrollTimer = null;
+        const AUTO_SCROLL_INTERVAL = 4000;
 
         const update = () => {
             track.style.transform = `translateX(-${currentIdx * 100}%)`;
             if (counter) counter.textContent = `${currentIdx + 1} / ${total}`;
+        };
+
+        const goNext = () => {
+            currentIdx = (currentIdx === total - 1) ? 0 : currentIdx + 1;
+            update();
+        };
+
+        const goPrev = () => {
+            currentIdx = (currentIdx === 0) ? total - 1 : currentIdx - 1;
+            update();
+        };
+
+        const stopAutoScroll = () => {
+            if (autoScrollTimer) {
+                clearInterval(autoScrollTimer);
+                autoScrollTimer = null;
+            }
+        };
+
+        const startAutoScroll = () => {
+            if (total <= 1) return;
+            stopAutoScroll();
+            autoScrollTimer = setInterval(goNext, AUTO_SCROLL_INTERVAL);
         };
 
         if (total > 1 && prevBtn && nextBtn) {
@@ -750,34 +804,47 @@
 
             prevBtn.onclick = (e) => {
                 e.stopPropagation();
-                currentIdx = (currentIdx === 0) ? total - 1 : currentIdx - 1;
-                update();
+                goPrev();
+                startAutoScroll();
             };
 
             nextBtn.onclick = (e) => {
                 e.stopPropagation();
-                currentIdx = (currentIdx === total - 1) ? 0 : currentIdx + 1;
-                update();
+                goNext();
+                startAutoScroll();
             };
+
+            if (dropzone) {
+                dropzone.addEventListener('mouseenter', stopAutoScroll);
+                dropzone.addEventListener('mouseleave', startAutoScroll);
+            }
+
+            setTimeout(startAutoScroll, staggerDelayMs);
         }
 
         update();
     }
 
-    initCarousel('ussr', ussrData);
-    initCarousel('germany', germanyData);
-    initCarousel('indonesia', indonesiaData);
-    initCarousel('pbr', pbrData);
-    initCarousel('ortho', orthoData);
+    initCarousel('ussr', ussrData, 0);
+    initCarousel('germany', germanyData, 500);
+    initCarousel('indonesia', indonesiaData, 1000);
 
-    // Optional rolls for Tiers 6 & 7 (falls back to orthoData until dedicated roll files exist)
+    // Tier 4: Aircraft Liveries (loads ./livery_roll.js when added; falls back to germanyData until then)
+    import('./livery_roll.js')
+        .then((mod) => initCarousel('livery', mod.image_container, 1500))
+        .catch(() => initCarousel('livery', germanyData, 1500));
+
+    initCarousel('pbr', pbrData, 2000);
+    initCarousel('ortho', orthoData, 2500);
+
+    // Optional rolls for Tiers 7 & 8 (falls back to orthoData until dedicated roll files exist)
     import('./raw_ortho_roll.js')
-        .then((mod) => initCarousel('raw-ortho', mod.image_container))
-        .catch(() => initCarousel('raw-ortho', orthoData));
+        .then((mod) => initCarousel('raw-ortho', mod.image_container, 3000))
+        .catch(() => initCarousel('raw-ortho', orthoData, 3000));
 
     import('./georeference.js')
-        .then((mod) => initCarousel('georef-ortho', mod.image_container))
-        .catch(() => initCarousel('georef-ortho', orthoData));
+        .then((mod) => initCarousel('georef-ortho', mod.image_container, 3500))
+        .catch(() => initCarousel('georef-ortho', orthoData, 3500));
 </script>
 
 </body>
