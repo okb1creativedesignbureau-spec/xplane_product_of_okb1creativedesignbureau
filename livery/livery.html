@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO & Metadata -->
+    <meta name="description" content="OKB-1 Creative Design Bureau - Freeware and Pay-What-You-Want X-Plane 12 aircraft liveries organized by airframe, including Flight Course 737-400 and LevelUp 737 NGX (WIP).">
+    <meta name="keywords" content="X-Plane 12 liveries, Flight Course 737-400 livery, LevelUp 737 NGX livery, Boeing 737 X-Plane paint, freeware aircraft liveries, OKB-1">
+    <meta name="author" content="OKB-1 Creative Design Bureau">
+    <!-- Open Graph / Social Media Preview Tags -->
+    <meta property="og:title" content="Aircraft Liveries Hangar | OKB-1 Creative Design Bureau">
+    <meta property="og:description" content="X-Plane 12 aircraft liveries organized by airframe: Flight Course 737-400, LevelUp 737 NGX (WIP), and upcoming releases.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/livery.html">
+
+    <!-- MODULAR FAVICON INJECTOR -->
+    <script type="module">
+        import { faviconData } from '../favicon_data.js';
+
+        const dynamicFavicon = document.createElement('link');
+        dynamicFavicon.rel = 'icon';
+        dynamicFavicon.type = 'image/png';
+        dynamicFavicon.href = faviconData;
+        document.head.appendChild(dynamicFavicon);
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "OKB-1 Aircraft Liveries Hangar",
+      "description": "X-Plane 12 aircraft liveries categorized by aircraft model: Flight Course 737-400, LevelUp 737 NGX (WIP), and Coming Soon.",
+      "url": "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/livery.html",
+      "provider": {
+        "@type": "Organization",
+        "name": "OKB-1 Creative Design Bureau"
+      }
+    }
+    </script>
+
+    <title>Aircraft Liveries | OKB-1 Creative Design Bureau</title>
+    <meta property="og:site_name" content="OKB-1 Creative Design Bureau">
+
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #111827;
+            --accent-color: #0ea5e9;
+            --accent-glow: rgba(14, 165, 233, 0.15);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #1e293b;
+            --row-height: 250px;
+            --grid-gap: 1.25rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 3rem 1rem;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .top-bar {
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .back-link {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.35rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+            font-weight: 700;
+        }
+
+        header p.subtitle {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.75rem;
+        }
+
+        header p.bio {
+            color: var(--text-secondary);
+            font-size: 0.98rem;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .model-nav {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .model-pill {
+            padding: 0.45rem 1rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-color);
+            background-color: var(--card-bg);
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .model-pill:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        .section-heading {
+            font-size: 1.35rem;
+            margin-bottom: 1.25rem;
+            border-left: 3px solid var(--accent-color);
+            padding-left: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* 3-column grid capped visually at 20 rows (up to 60 cards per page) and scrollable */
+        .livery-grid-3x20 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-auto-rows: var(--row-height);
+            gap: var(--grid-gap);
+            max-height: calc((var(--row-height) * 20) + (var(--grid-gap) * 19));
+            overflow-y: auto;
+            padding-right: 0.25rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 780px) {
+            .livery-grid-3x20 {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 520px) {
+            .livery-grid-3x20 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .livery-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .livery-card:hover {
+            border-color: rgba(14, 165, 233, 0.45);
+            transform: translateY(-2px);
+        }
+
+        .badge {
+            display: inline-block;
+            width: fit-content;
+            background-color: var(--accent-glow);
+            color: var(--accent-color);
+            padding: 0.2rem 0.65rem;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            margin-bottom: 0.65rem;
+            border: 1px solid rgba(14, 165, 233, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge-open {
+            background-color: rgba(34, 197, 94, 0.15);
+            color: #22c55e;
+            border-color: rgba(34, 197, 94, 0.3);
+        }
+
+        .badge-wip {
+            background-color: rgba(245, 158, 11, 0.15);
+            color: #fbbf24;
+            border-color: rgba(245, 158, 11, 0.35);
+        }
+
+        .livery-card h2 {
+            font-size: 1.12rem;
+            margin-bottom: 0.35rem;
+            line-height: 1.3;
+        }
+
+        .livery-card p {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.55rem 1rem;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-decoration: none;
+            text-align: center;
+            transition: background-color 0.2s ease, opacity 0.2s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: #0b0f19;
+            font-weight: 700;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        .info-box {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .info-box p {
+            color: var(--text-secondary);
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="top-bar">
+        <a href="../index.html" class="back-link">&larr; Back to Main Hangar</a>
+        <span style="color: var(--text-secondary); font-size: 0.82rem;">OKB-1 LIVERY BAY // 3&times;20 GRID (MAX 60 / PAGE)</span>
+    </div>
+
+    <header>
+        <p class="subtitle">X-Plane 12 Paint &amp; Livery Bay</p>
+        <h1>Aircraft Liveries</h1>
+        <p class="bio">
+            Freeware liveries distributed via Pay-What-You-Want on Gumroad, organized by aircraft model in-game.
+        </p>
+    </header>
+
+    <nav class="model-nav" aria-label="Aircraft Model Sections">
+        <a href="#fc-737-400" class="model-pill">1. Flight Course 737-400</a>
+        <a href="#levelup-737-ngx" class="model-pill">2. LevelUp 737 NGX (WIP)</a>
+        <a href="#coming-soon" class="model-pill">3. Coming Soon</a>
+    </nav>
+
+    <main>
+        <h2 class="section-heading">Aircraft Models (UI/UX Preview — 3 of 60 Capacity)</h2>
+
+        <div class="livery-grid-3x20" id="livery-grid">
+            <!-- 1. Flight Course 737-400 -->
+            <article class="livery-card" id="fc-737-400">
+                <div>
+                    <span class="badge badge-open">Available &bull; PWYW</span>
+                    <h2>1. Flight Course 737-400</h2>
+                    <p>Liveries tailored for the Flight Course 737-400 airframe in X-Plane 12.</p>
+                </div>
+                <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get on Gumroad</a>
+            </article>
+
+            <!-- 2. LevelUp 737 NGX (WIP) -->
+            <article class="livery-card" id="levelup-737-ngx">
+                <div>
+                    <span class="badge badge-wip">Work in Progress</span>
+                    <h2>2. LevelUp 737 NGX (WIP)</h2>
+                    <p>Active work-in-progress liveries for the LevelUp 737 NGX series in X-Plane 12.</p>
+                </div>
+                <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Gumroad Page</a>
+            </article>
+
+            <!-- 3. Coming Soon -->
+            <article class="livery-card" id="coming-soon">
+                <div>
+                    <span class="badge">Queued</span>
+                    <h2>3. Coming Soon</h2>
+                    <p>Additional X-Plane 12 aircraft models and livery sets queued next.</p>
+                </div>
+                <a href="../index.html" class="btn btn-secondary">Main Hangar</a>
+            </article>
+        </div>
+
+        <section class="info-box">
+            <h2 class="section-heading" style="border: none; padding: 0; margin-bottom: 0.85rem;">Distribution &amp; Support</h2>
+            <p>
+                Freeware aircraft liveries are distributed via Pay-What-You-Want on Gumroad. Optional tips and PWYW support are deeply appreciated and help fund ongoing X-Plane 12 scenery, orthophoto, and livery development.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="copyright-year">2026</span> OKB-1 Creative Design Bureau. All rights reserved.</p>
+    </footer>
+</div>
+
+<script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
