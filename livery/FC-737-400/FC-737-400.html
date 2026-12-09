@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO & Metadata -->
+    <meta name="description" content="OKB-1 Creative Design Bureau - Freeware X-Plane 12 Flight Course 737-400 liveries organized by nation: Indonesia (Batavia, AdamAir, Merpati), Post-USSR (UTair, Ukraine International), and Europe (Jet2.com, EasyJet, Condor).">
+    <meta name="keywords" content="X-Plane 12 737-400 livery, Flight Course 737-400 liveries, Batavia Air 737, AdamAir 737, Merpati 737, UTair 737, Ukraine International 737, Jet2 737, EasyJet 737, Condor 737, OKB-1">
+    <meta name="author" content="OKB-1 Creative Design Bureau">
+    <!-- Open Graph / Social Media Preview Tags -->
+    <meta property="og:title" content="Flight Course 737-400 Liveries | OKB-1 Creative Design Bureau">
+    <meta property="og:description" content="Freeware and PWYW X-Plane 12 liveries for the Flight Course 737-400 across Indonesia, Post-USSR, and European operators.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/FC-737-400.html">
+
+    <!-- MODULAR FAVICON INJECTOR -->
+    <script type="module">
+        import { faviconData } from '../../favicon_data.js';
+
+        const dynamicFavicon = document.createElement('link');
+        dynamicFavicon.rel = 'icon';
+        dynamicFavicon.type = 'image/png';
+        dynamicFavicon.href = faviconData;
+        document.head.appendChild(dynamicFavicon);
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Flight Course 737-400 Liveries — OKB-1 Creative Design Bureau",
+      "description": "X-Plane 12 Flight Course 737-400 liveries organized by nation and region: Indonesia, Post-USSR, and Western Europe.",
+      "url": "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/FC-737-400.html",
+      "provider": {
+        "@type": "Organization",
+        "name": "OKB-1 Creative Design Bureau"
+      }
+    }
+    </script>
+
+    <title>Flight Course 737-400 Liveries | OKB-1 Creative Design Bureau</title>
+    <meta property="og:site_name" content="OKB-1 Creative Design Bureau">
+
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #111827;
+            --accent-color: #0ea5e9;
+            --accent-glow: rgba(14, 165, 233, 0.15);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 3rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .top-bar {
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+        }
+
+        .back-link {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.35rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+            font-weight: 700;
+        }
+
+        header p.subtitle {
+            color: var(--accent-color);
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.75rem;
+        }
+
+        header p.bio {
+            color: var(--text-secondary);
+            font-size: 0.98rem;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .section-heading {
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            border-left: 3px solid var(--accent-color);
+            padding-left: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+
+        .product-grid {
+            display: grid;
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .product-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: border-color 0.2s ease;
+        }
+
+        .product-card:hover {
+            border-color: rgba(14, 165, 233, 0.4);
+        }
+
+        .preview-dropzone {
+            width: 100%;
+            height: 270px;
+            background-color: #080c14;
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .carousel-track {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            transition: transform 0.45s ease-in-out;
+        }
+
+        .carousel-slide {
+            min-width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .carousel-nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(11, 15, 25, 0.75);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            z-index: 5;
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .carousel-nav-btn:hover {
+            background: var(--accent-color);
+            color: #0b0f19;
+            border-color: var(--accent-color);
+        }
+
+        .carousel-nav-btn.prev { left: 10px; }
+        .carousel-nav-btn.next { right: 10px; }
+
+        .carousel-counter {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(11, 15, 25, 0.85);
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            z-index: 5;
+        }
+
+        .dropzone-text {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            padding: 1rem;
+            pointer-events: none;
+            border: 2px dashed rgba(148, 163, 184, 0.2);
+            border-radius: 8px;
+            width: 85%;
+            height: 80%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            position: absolute;
+            top: 10%;
+            left: 7.5%;
+        }
+
+        .dropzone-text span {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        .product-header {
+            padding: 2rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--accent-glow);
+            color: var(--accent-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(14, 165, 233, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge-open {
+            background-color: rgba(34, 197, 94, 0.15);
+            color: #22c55e;
+            border-color: rgba(34, 197, 94, 0.3);
+        }
+
+        .badge-gis {
+            background-color: rgba(249, 115, 22, 0.15);
+            color: #fb923c;
+            border-color: rgba(249, 115, 22, 0.3);
+        }
+
+        .product-header h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .airline-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.85rem;
+        }
+
+        .airline-tag {
+            background-color: #080c14;
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 0.25rem 0.7rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .product-body {
+            padding: 2rem;
+        }
+
+        .product-body p {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            flex: 1;
+            min-width: 190px;
+            transition: background-color 0.2s ease, opacity 0.2s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-color);
+            color: #0b0f19;
+            font-weight: 700;
+        }
+
+        .btn-primary:hover {
+            opacity: 0.9;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        .promo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .promo-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .promo-card:hover {
+            border-color: rgba(14, 165, 233, 0.4);
+        }
+
+        .promo-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .promo-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .vision-box {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .vision-box p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="top-bar">
+        <div class="nav-links">
+            <a href="../livery.html" class="back-link">&larr; All Aircraft Models</a>
+            <a href="../../index.html" class="back-link">&larr; Main Hangar</a>
+        </div>
+        <span style="color: var(--text-secondary); font-size: 0.82rem;">AIRFRAME // FLIGHT COURSE 737-400</span>
+    </div>
+
+    <header>
+        <p class="subtitle">X-Plane 12 Livery Collection</p>
+        <h1>Flight Course 737-400 Liveries</h1>
+        <p class="bio">
+            Freeware &amp; Pay-What-You-Want liveries organized by nation and operating region for the Flight Course 737-400.
+        </p>
+    </header>
+
+    <main>
+        <h2 class="section-heading">Liveries by Nation &amp; Region</h2>
+
+        <div class="product-grid">
+            <!-- 1. Indonesia -->
+            <div class="product-card" id="indonesia-liveries">
+                <div class="preview-dropzone">
+                    <button class="carousel-nav-btn prev" id="idn-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="idn-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="idn-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="idn-track"></div>
+                    <div class="dropzone-text" id="idn-text">
+                        <span>Indonesia Operators</span>
+                        Loading preview gallery...
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge badge-open">Indonesia &bull; Freeware / PWYW</span>
+                    <h2>1. Indonesia (Batavia, AdamAir, Merpati)</h2>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">
+                        Classic Indonesian Boeing 737-400 operators recreated for domestic trunk and island-hopping routes across the archipelago.
+                    </p>
+                    <div class="airline-tags">
+                        <span class="airline-tag">Batavia Air</span>
+                        <span class="airline-tag">Adam Air</span>
+                        <span class="airline-tag">Merpati Nusantara</span>
+                    </div>
+                </div>
+                <div class="product-body">
+                    <p>Includes fuselage markings, registration details, and weathered surface finishes ready for X-Plane 12.</p>
+                    <div class="btn-group">
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Gumroad (PWYW)</a>
+                        <a href="../../indonesia_dlc/indonesia_dlc.html" class="btn btn-secondary">Fly with Indonesia DLC &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Post-USSR / Eastern Europe -->
+            <div class="product-card" id="post-ussr-liveries">
+                <div class="preview-dropzone">
+                    <button class="carousel-nav-btn prev" id="ussr-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="ussr-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="ussr-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="ussr-track"></div>
+                    <div class="dropzone-text" id="ussr-text">
+                        <span>Post-USSR Operators</span>
+                        Loading preview gallery...
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge badge-open">Post-USSR &bull; Freeware / PWYW</span>
+                    <h2>2. Russia &amp; Ukraine (UTair, Ukraine International)</h2>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">
+                        Post-Soviet Western-built narrowbody liveries tailored for regional hub and medium-haul operations across Eastern Europe and Siberia.
+                    </p>
+                    <div class="airline-tags">
+                        <span class="airline-tag">UTair</span>
+                        <span class="airline-tag">Ukraine International Airlines</span>
+                    </div>
+                </div>
+                <div class="product-body">
+                    <p>Authentic tailfin markings, Cyrillic/English titles, and period-accurate fleet registrations.</p>
+                    <div class="btn-group">
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Gumroad (PWYW)</a>
+                        <a href="../../post_ussr_dlc/post_ussr_dlc.html" class="btn btn-secondary">Fly with Post-USSR DLC &rarr;</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Western Europe (UK & Germany) -->
+            <div class="product-card" id="europe-liveries">
+                <div class="preview-dropzone">
+                    <button class="carousel-nav-btn prev" id="eu-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="eu-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="eu-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="eu-track"></div>
+                    <div class="dropzone-text" id="eu-text">
+                        <span>UK &amp; Germany Operators</span>
+                        Loading preview gallery...
+                    </div>
+                </div>
+                <div class="product-header">
+                    <span class="badge badge-open">Western Europe &bull; Freeware / PWYW</span>
+                    <h2>3. United Kingdom &amp; Germany (Jet2.com, EasyJet, Condor)</h2>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">
+                        European leisure and low-cost carrier schemes for high-density continental and holiday charter sectors.
+                    </p>
+                    <div class="airline-tags">
+                        <span class="airline-tag">Jet2.com (UK)</span>
+                        <span class="airline-tag">EasyJet (UK)</span>
+                        <span class="airline-tag">Condor (Germany)</span>
+                    </div>
+                </div>
+                <div class="product-body">
+                    <p>Clean high-contrast fuselage stripes, accurate engine cowling colors, and crisp registration stencils.</p>
+                    <div class="btn-group">
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download on Gumroad (PWYW)</a>
+                        <a href="../../german_lost_airport/german_lost_airport.html" class="btn btn-secondary">Fly with Germany Scenery &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Built-In Own-Product Cross-Promo Strip -->
+        <h2 class="section-heading">Complete Your Route — OKB-1 Sceneries &amp; Orthophotos</h2>
+        <div class="promo-grid">
+            <div class="promo-card">
+                <div>
+                    <span class="badge">X-Plane 12 DLC</span>
+                    <h3>Indonesia &amp; Post-USSR DLCs</h3>
+                    <p>Pair your Batavia, AdamAir, Merpati, UTair, and UIA flights with custom regional airports.</p>
+                </div>
+                <a href="../../index.html" class="btn btn-primary">Explore Regional DLCs</a>
+            </div>
+
+            <div class="promo-card">
+                <div>
+                    <span class="badge">X-Plane 12 Scenery</span>
+                    <h3>Germany Lost Airport</h3>
+                    <p>Historical German airfields and Berlin corridor layouts reconstructed from archival blueprints.</p>
+                </div>
+                <a href="../../german_lost_airport/german_lost_airport.html" class="btn btn-secondary">View Germany Scenery</a>
+            </div>
+
+            <div class="promo-card">
+                <div>
+                    <span class="badge badge-gis">Georeferenced GIS</span>
+                    <h3>KH-9 HEXAGON Swaths (A–J)</h3>
+                    <p>1979 Cold War reconnaissance GeoTIFF mosaics rectified in EPSG:25833 for scenery &amp; GIS workflows.</p>
+                </div>
+                <a href="../../georeference/europe/ddr/D3C1215-100217F017_swath/swath_all.html" class="btn btn-secondary">Inspect KH-9 Swaths</a>
+            </div>
+        </div>
+
+        <section class="vision-box">
+            <h2 class="section-heading" style="border: none; padding: 0; margin-bottom: 0.85rem;">Distribution &amp; Support</h2>
+            <p>
+                Distributed under a non-commercial use model via Pay-What-You-Want on Gumroad. Coffee money tips and "Pay as You Want" support are deeply appreciated.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="copyright-year">2026</span> OKB-1 Creative Design Bureau. All rights reserved.</p>
+    </footer>
+</div>
+
+<script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+</script>
+
+<!-- Dynamic ES Module Carousel Loader with Auto-Scroll -->
+<script type="module">
+    import { image_container as allFc737Data } from './all_images/livery_fc737_roll.js';
+
+    function initCarousel(prefix, data, staggerDelayMs = 0) {
+        if (!Array.isArray(data) || data.length === 0) return;
+
+        const track = document.getElementById(`${prefix}-track`);
+        const fallbackText = document.getElementById(`${prefix}-text`);
+        const prevBtn = document.getElementById(`${prefix}-prev`);
+        const nextBtn = document.getElementById(`${prefix}-next`);
+        const counter = document.getElementById(`${prefix}-counter`);
+        const dropzone = track ? track.closest('.preview-dropzone') : null;
+
+        if (!track) return;
+
+        track.innerHTML = '';
+        if (fallbackText) fallbackText.style.display = 'none';
+
+        data.forEach((item, idx) => {
+            const slide = document.createElement('div');
+            slide.className = 'carousel-slide';
+            const img = document.createElement('img');
+            img.src = item.url;
+            img.alt = item.name || `${prefix.toUpperCase()} Livery ${idx + 1}`;
+            slide.appendChild(img);
+            track.appendChild(slide);
+        });
+
+        let currentIdx = 0;
+        const total = data.length;
+        let autoScrollTimer = null;
+        const AUTO_SCROLL_INTERVAL = 4000;
+
+        const update = () => {
+            track.style.transform = `translateX(-${currentIdx * 100}%)`;
+            if (counter) counter.textContent = `${currentIdx + 1} / ${total}`;
+        };
+
+        const goNext = () => {
+            currentIdx = (currentIdx === total - 1) ? 0 : currentIdx + 1;
+            update();
+        };
+
+        const goPrev = () => {
+            currentIdx = (currentIdx === 0) ? total - 1 : currentIdx - 1;
+            update();
+        };
+
+        const stopAutoScroll = () => {
+            if (autoScrollTimer) {
+                clearInterval(autoScrollTimer);
+                autoScrollTimer = null;
+            }
+        };
+
+        const startAutoScroll = () => {
+            if (total <= 1) return;
+            stopAutoScroll();
+            autoScrollTimer = setInterval(goNext, AUTO_SCROLL_INTERVAL);
+        };
+
+        if (total > 1 && prevBtn && nextBtn) {
+            prevBtn.style.display = 'flex';
+            nextBtn.style.display = 'flex';
+            if (counter) counter.style.display = 'block';
+
+            prevBtn.onclick = (e) => {
+                e.stopPropagation();
+                goPrev();
+                startAutoScroll();
+            };
+
+            nextBtn.onclick = (e) => {
+                e.stopPropagation();
+                goNext();
+                startAutoScroll();
+            };
+
+            if (dropzone) {
+                dropzone.addEventListener('mouseenter', stopAutoScroll);
+                dropzone.addEventListener('mouseleave', startAutoScroll);
+            }
+
+            setTimeout(startAutoScroll, staggerDelayMs);
+        }
+
+        update();
+    }
+
+    // Loads all 12 images across the 3 nation cards by default;
+    // split into separate roll JS files later when you want per-nation galleries.
+    initCarousel('idn', allFc737Data, 0);
+    initCarousel('ussr', allFc737Data, 700);
+    initCarousel('eu', allFc737Data, 1400);
+</script>
+
+</body>
+</html>
