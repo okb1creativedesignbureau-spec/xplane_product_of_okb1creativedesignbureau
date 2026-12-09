@@ -523,7 +523,7 @@
             const slide = document.createElement('div');
             slide.className = 'carousel-slide';
             const img = document.createElement('img');
-            img.src = item.url;
+            img.src = item.url.replace(/^\.\/all_images\//, './FC-737-400/all_images/');
             img.alt = item.name || `${prefix.toUpperCase()} Livery Preview ${idx + 1}`;
             slide.appendChild(img);
             track.appendChild(slide);
