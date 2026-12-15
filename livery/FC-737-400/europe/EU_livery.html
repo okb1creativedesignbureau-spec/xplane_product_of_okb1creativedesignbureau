@@ -537,7 +537,7 @@
                     <div class="carousel-track" id="jet2-track"></div>
                     <div class="dropzone-text" id="jet2-text">
                         <span>Jet2.com (United Kingdom)</span>
-                        Individual gallery queued — visible in main showcase above
+                        Loading Jet2 livery gallery...
                     </div>
                 </div>
                 <div class="featured-body">
@@ -557,7 +557,7 @@
                         <span class="reg-pill">Classic Tail</span>
                     </div>
                     <div class="btn-group" style="max-width: 340px;">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Jet2 Pack (PWYW) &rarr;</a>
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Jet2 Pack (PWYW) &rarr;</a>
                     </div>
                 </div>
             </article>
@@ -657,6 +657,7 @@
 <script type="module">
     import { image_container as euData } from './img_europe/livery_europe_roll.js';
     import { image_container as condorData } from './img_Condor/livery_condor_roll.js';
+    import { image_container as jet2Data } from './img_jet2/livery_jet2_roll.js';
     import { image_container as easyjetData } from './img_EZjet/livery_easyjet_roll.js';
     import { image_container as teaData } from './img_TEA/livery_tea_roll.js';
 
@@ -755,6 +756,7 @@
 
     initShowcaseCarousel('eu', euData, 0);
     initShowcaseCarousel('condor', condorData, 800);
+    initShowcaseCarousel('jet2', jet2Data, 1200);
     initShowcaseCarousel('easyjet', easyjetData, 1600);
     initShowcaseCarousel('tea', teaData, 2400);
 </script>
