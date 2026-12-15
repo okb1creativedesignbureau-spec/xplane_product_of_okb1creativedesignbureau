@@ -762,6 +762,7 @@
 <!-- Dynamic ES Module Carousel Loader with Auto-Scroll -->
 <script type="module">
     import { image_container as allFc737Data } from './all_images/livery_fc737_roll.js';
+    import { image_container as euFc737Data } from './europe/img_europe/livery_europe_roll.js';
 
     function initCarousel(prefix, data, staggerDelayMs = 0) {
         if (!Array.isArray(data) || data.length === 0) return;
@@ -851,8 +852,7 @@
 
     initCarousel('sea', allFc737Data, 0);
     initCarousel('cis', allFc737Data, 700);
-    initCarousel('eu', allFc737Data, 1400);
-    
+    initCarousel('eu', euFc737Data, 1400);
 </script>
 
 </body>
