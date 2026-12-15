@@ -572,7 +572,7 @@
                     <div class="carousel-track" id="easyjet-track"></div>
                     <div class="dropzone-text" id="easyjet-text">
                         <span>EasyJet &amp; EasyJet Switzerland (UK / CH)</span>
-                        Individual gallery queued — visible in main showcase above
+                        Loading EasyJet livery gallery...
                     </div>
                 </div>
                 <div class="featured-body">
@@ -593,7 +593,7 @@
                         <span class="reg-pill">HB-IIJ (CH)</span>
                     </div>
                     <div class="btn-group" style="max-width: 340px;">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download EasyJet Pack (PWYW) &rarr;</a>
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download EasyJet Pack (PWYW) &rarr;</a>
                     </div>
                 </div>
             </article>
@@ -657,6 +657,7 @@
 <script type="module">
     import { image_container as euData } from './img_europe/livery_europe_roll.js';
     import { image_container as condorData } from './img_Condor/livery_condor_roll.js';
+    import { image_container as easyjetData } from './img_EZjet/livery_easyjet_roll.js';
 
     function initShowcaseCarousel(prefix, data, staggerDelayMs = 0) {
         if (!Array.isArray(data) || data.length === 0) return;
@@ -753,6 +754,7 @@
 
     initShowcaseCarousel('eu', euData, 0);
     initShowcaseCarousel('condor', condorData, 800);
+    initShowcaseCarousel('easyjet', easyjetData, 1600);
 </script>
 
 </body>
