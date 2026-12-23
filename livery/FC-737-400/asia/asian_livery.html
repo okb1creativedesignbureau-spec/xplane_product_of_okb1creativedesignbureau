@@ -360,12 +360,6 @@
             border-color: rgba(34, 197, 94, 0.3);
         }
 
-        .badge-planned {
-            background-color: rgba(148, 163, 184, 0.15);
-            color: var(--text-secondary);
-            border-color: rgba(148, 163, 184, 0.3);
-        }
-
         .reg-list {
             display: flex;
             flex-wrap: wrap;
@@ -461,13 +455,12 @@
         <p class="subtitle">X-Plane 12 &bull; Flight Course 737-400</p>
         <h1>Asian Airlines Liveries</h1>
         <p class="bio">
-            Asian Boeing 737-400 and Classic liveries for X-Plane 12—featuring Solaseed Air Inc and JAL Transoceanic, with Korean carriers queued for future updates.
+            Asian Boeing 737-400 and Classic liveries for X-Plane 12—featuring Solaseed Air Inc and JAL Transoceanic, with additional Asian operators queued next.
         </p>
     </header>
 
     <nav class="airline-nav" aria-label="Asian Airlines">
         <a href="#solaseed" class="airline-pill">1. Solaseed Air Inc (JP)</a>
-        <a href="#jal-transoceanic" class="airline-pill">2. JAL Transoceanic (JP)</a>
     </nav>
 
     <main>
@@ -480,15 +473,11 @@
                 <div class="carousel-caption-bar" id="asia-caption" style="display: none;">Loading preview...</div>
                 <div class="carousel-counter" id="asia-counter" style="display: none;">1 / 1</div>
                 <div class="carousel-track" id="asia-track"></div>
-                <div class="dropzone-text" id="asia-text">
-                    <span>Asia Showcase</span>
-                    Loading Asian livery gallery...
-                </div>
             </div>
             <div class="featured-body">
-                <span class="badge badge-open">4 Screenshots &bull; PWYW on Gumroad</span>
+                <span class="badge badge-open">PWYW on Gumroad</span>
                 <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1.1rem;">
-                    Browse in-sim screenshots across our Asian 737-400 paint set—powered by <code>livery_asian_roll.js</code>.
+                    Browse in-sim screenshots across our Asian 737-400 paint set—powered by <code>./img_solaseed-air/livery_solaseed-air_roll.js</code>.
                 </p>
                 <div class="btn-group" style="max-width: 520px;">
                     <a href="../FC-737-400.html" class="btn btn-secondary">Back to Region Index</a>
@@ -505,190 +494,4 @@
                     <button class="carousel-nav-btn prev" id="solaseed-prev" style="display: none;" aria-label="Previous Solaseed Air screenshot">&#10094;</button>
                     <button class="carousel-nav-btn next" id="solaseed-next" style="display: none;" aria-label="Next Solaseed Air screenshot">&#10095;</button>
                     <div class="carousel-caption-bar" id="solaseed-caption" style="display: none;">Loading Solaseed Air preview...</div>
-                    <div class="carousel-counter" id="solaseed-counter" style="display: none;">1 / 1</div>
-                    <div class="carousel-track" id="solaseed-track"></div>
-                    <div class="dropzone-text" id="solaseed-text">
-                        <span>Solaseed Air Inc (Japan)</span>
-                        Loading Solaseed Air livery gallery...
-                    </div>
-                </div>
-                <div class="featured-body">
-                    <div class="airline-header-row">
-                        <div>
-                            <span class="badge badge-open">Active &bull; 4 Screenshots</span>
-                            <h3>1. Solaseed Air Inc</h3>
-                        </div>
-                        <span class="nation-tag">NATION // JAPAN (JP)</span>
-                    </div>
-                    <p style="color: var(--text-secondary); font-size: 0.92rem;">
-                        Japanese regional Boeing 737-400 and Classic paint variations for the Flight Course airframe in X-Plane 12, including standard and modded schemes.
-                    </p>
-                    <div class="reg-list">
-                        <span class="reg-pill">737-400 Livery</span>
-                        <span class="reg-pill">737 Classic XP-12</span>
-                        <span class="reg-pill">XP-12 Mod</span>
-                    </div>
-                    <div class="btn-group" style="max-width: 340px;">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Pack (PWYW) &rarr;</a>
-                    </div>
-                </div>
-            </article>
-
-            <!-- 2. JAL Transoceanic -->
-            <article class="airline-showcase-card" id="jal-transoceanic">
-                <div class="featured-dropzone" id="jal-showcase-dropzone">
-                    <button class="carousel-nav-btn prev" id="jal-prev" style="display: none;" aria-label="Previous JAL Transoceanic screenshot">&#10094;</button>
-                    <button class="carousel-nav-btn next" id="jal-next" style="display: none;" aria-label="Next JAL Transoceanic screenshot">&#10095;</button>
-                    <div class="carousel-caption-bar" id="jal-caption" style="display: none;">Loading JAL Transoceanic preview...</div>
-                    <div class="carousel-counter" id="jal-counter" style="display: none;">1 / 1</div>
-                    <div class="carousel-track" id="jal-track"></div>
-                    <div class="dropzone-text" id="jal-text">
-                        <span>JAL Transoceanic (Japan)</span>
-                        Add <code>./img_jal-transoceanic/livery_jal_roll.js</code> (or update the import) to enable this gallery.
-                    </div>
-                </div>
-                <div class="featured-body">
-                    <div class="airline-header-row">
-                        <div>
-                            <span class="badge badge-planned">Queued &bull; Roll Pending</span>
-                            <h3>2. JAL Transoceanic</h3>
-                        </div>
-                        <span class="nation-tag">NATION // JAPAN (JP)</span>
-                    </div>
-                    <p style="color: var(--text-secondary); font-size: 0.92rem;">
-                        Japan Transocean Air / JAL Transoceanic Boeing 737-400 livery set for X-Plane 12 island-hopper and domestic trunk operations.
-                    </p>
-                    <div class="reg-list">
-                        <span class="reg-pill">JTA / JAL Transoceanic</span>
-                        <span class="reg-pill">Flight Course 737-400</span>
-                    </div>
-                    <div class="btn-group" style="max-width: 340px;">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Gumroad Hangar &rarr;</a>
-                    </div>
-                </div>
-            </article>
-        </div>
-
-        <section class="info-box">
-            <h2 class="section-heading" style="border: none; padding: 0; margin-bottom: 0.75rem;">Distribution &amp; Support</h2>
-            <p style="margin-bottom: 0.85rem;">
-                Distributed under a non-commercial use model via Pay-What-You-Want on Gumroad. Coffee money tips and "Pay as You Want" support are deeply appreciated.
-            </p>
-            <div class="btn-group" style="max-width: 440px;">
-                <a href="https://ko-fi.com/okb1creativedesignbureau" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Support on Ko-fi</a>
-                <a href="../FC-737-400.html" class="btn btn-secondary">Flight Course 737-400 Info</a>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; <span id="copyright-year">2026</span> OKB-1 Creative Design Bureau. All rights reserved.</p>
-    </footer>
-</div>
-
-<script>
-    document.getElementById('copyright-year').textContent = new Date().getFullYear();
-</script>
-
-<script type="module">
-    import { image_container as asianData } from './img_asian/livery_asian_roll.js';
-
-    function initShowcaseCarousel(prefix, data, staggerDelayMs = 0) {
-        if (!Array.isArray(data) || data.length === 0) return;
-
-        const track = document.getElementById(`${prefix}-track`);
-        const fallbackText = document.getElementById(`${prefix}-text`);
-        const prevBtn = document.getElementById(`${prefix}-prev`);
-        const nextBtn = document.getElementById(`${prefix}-next`);
-        const counter = document.getElementById(`${prefix}-counter`);
-        const caption = document.getElementById(`${prefix}-caption`);
-        const dropzone = document.getElementById(`${prefix}-showcase-dropzone`);
-
-        if (!track) return;
-
-        track.innerHTML = '';
-        if (fallbackText) fallbackText.style.display = 'none';
-
-        data.forEach((item, idx) => {
-            const slide = document.createElement('div');
-            slide.className = 'carousel-slide';
-            const img = document.createElement('img');
-            img.src = item.url;
-            img.alt = item.name
-                ? `${item.name} — Flight Course 737-400 Livery Preview ${idx + 1}`
-                : `${prefix.toUpperCase()} 737-400 Livery Preview ${idx + 1}`;
-            slide.appendChild(img);
-            track.appendChild(slide);
-        });
-
-        let currentIdx = 0;
-        const total = data.length;
-        let autoScrollTimer = null;
-        const AUTO_SCROLL_INTERVAL = 4200;
-
-        const update = () => {
-            track.style.transform = `translateX(-${currentIdx * 100}%)`;
-            if (counter) counter.textContent = `${currentIdx + 1} / ${total}`;
-            if (caption) {
-                caption.style.display = 'block';
-                caption.textContent = data[currentIdx].name || `Livery Preview ${currentIdx + 1}`;
-            }
-        };
-
-        const goNext = () => {
-            currentIdx = (currentIdx === total - 1) ? 0 : currentIdx + 1;
-            update();
-        };
-
-        const goPrev = () => {
-            currentIdx = (currentIdx === 0) ? total - 1 : currentIdx - 1;
-            update();
-        };
-
-        const stopAutoScroll = () => {
-            if (autoScrollTimer) {
-                clearInterval(autoScrollTimer);
-                autoScrollTimer = null;
-            }
-        };
-
-        const startAutoScroll = () => {
-            if (total <= 1) return;
-            stopAutoScroll();
-            autoScrollTimer = setInterval(goNext, AUTO_SCROLL_INTERVAL);
-        };
-
-        if (total > 1 && prevBtn && nextBtn) {
-            prevBtn.style.display = 'flex';
-            nextBtn.style.display = 'flex';
-            if (counter) counter.style.display = 'block';
-
-            prevBtn.onclick = (e) => {
-                e.stopPropagation();
-                goPrev();
-                startAutoScroll();
-            };
-
-            nextBtn.onclick = (e) => {
-                e.stopPropagation();
-                goNext();
-                startAutoScroll();
-            };
-
-            if (dropzone) {
-                dropzone.addEventListener('mouseenter', stopAutoScroll);
-                dropzone.addEventListener('mouseleave', startAutoScroll);
-            }
-
-            setTimeout(startAutoScroll, staggerDelayMs);
-        }
-
-        update();
-    }
-
-    initShowcaseCarousel('asia', asianData, 0);
-    initShowcaseCarousel('solaseed', asianData, 800);
-</script>
-
-</body>
-</html>
+                    <div class="carousel
