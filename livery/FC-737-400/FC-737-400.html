@@ -520,7 +520,11 @@
             <!-- 2. Asia -->
             <div class="product-card" id="asia">
                 <div class="preview-dropzone">
-                    <div class="dropzone-text">
+                    <button class="carousel-nav-btn prev" id="asia-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="asia-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="asia-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="asia-track"></div>
+                    <div class="dropzone-text" id="asia-text">
                         <span>Asia</span>
                         Solaseed Air 737 &bull; JAL Transoceanic queued next
                     </div>
@@ -651,7 +655,11 @@
             <!-- 7. North America -->
             <div class="product-card" id="north-america">
                 <div class="preview-dropzone">
-                    <div class="dropzone-text">
+                    <button class="carousel-nav-btn prev" id="na-prev" style="display: none;">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="na-next" style="display: none;">&#10095;</button>
+                    <div class="carousel-counter" id="na-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="na-track"></div>
+                    <div class="dropzone-text" id="na-text">
                         <span>North America (NA)</span>
                         Hooters Air 737 &bull; More US/CA operators queued
                     </div>
@@ -768,8 +776,11 @@
 
 <!-- Dynamic ES Module Carousel Loader with Auto-Scroll -->
 <script type="module">
-    import { image_container as allFc737Data } from './all_images/livery_fc737_roll.js';
+    import { image_container as seaFc737Data } from './all_images/livery_fc737_roll.js';
+    import { image_container as asiaFc737Data } from './asia/img_asian/livery_asian_roll.js';
+    import { image_container as cisFc737Data } from './cis/img_cis/livery_cis_roll.js';
     import { image_container as euFc737Data } from './europe/img_europe/livery_europe_roll.js';
+    import { image_container as naFc737Data } from './na/img_na/livery_na_roll.js';
 
     function initCarousel(prefix, data, staggerDelayMs = 0) {
         if (!Array.isArray(data) || data.length === 0) return;
@@ -857,9 +868,11 @@
         update();
     }
 
-    initCarousel('sea', allFc737Data, 0);
-    initCarousel('cis', allFc737Data, 700);
-    initCarousel('eu', euFc737Data, 1400);
+    initCarousel('sea', seaFc737Data, 0);
+    initCarousel('asia', asiaFc737Data, 450);
+    initCarousel('cis', cisFc737Data, 900);
+    initCarousel('eu', euFc737Data, 1350);
+    initCarousel('na', naFc737Data, 1800);
 </script>
 
 </body>
