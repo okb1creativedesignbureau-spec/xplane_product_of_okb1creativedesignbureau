@@ -134,5 +134,21 @@ export const image_container = [
   {
     name: "XPlane 737-400 Jet2 Flight Course TF-ELZ",
     url: new URL("./XPlane%20737-400%20Jet2%20Flight%20Course%20TF-ELZ.png", import.meta.url).href
+  },
+  {
+    name: "airBaltic Flight Course 737-400 XP-12 livery",
+    url: new URL("./airBaltic%20Flight%20Course%20737-400%20XP-12%20livery.png", import.meta.url).href
+  },
+  {
+    name: "airBaltic Flight Course 737-400 X-Plane 12 livery",
+    url: new URL("./airBaltic%20Flight%20Course%20737-400%20X-Plane%2012%20livery.png", import.meta.url).href
+  },
+  {
+    name: "airBaltic Flight Course B734 X-Plane 12 livery",
+    url: new URL("./airBaltic%20Flight%20Course%20B734%20X-Plane%2012%20livery.png", import.meta.url).href
+  },
+  {
+    name: "airBaltic Flight Course FC 737-400 X-Plane 12 livery",
+    url: new URL("./airBaltic%20Flight%20Course%20FC%20737-400%20X-Plane%2012%20livery.png", import.meta.url).href
   }
 ];
