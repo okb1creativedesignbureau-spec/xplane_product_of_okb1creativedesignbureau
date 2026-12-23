@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- SEO & Metadata -->
-    <meta name="description" content="OKB-1 Creative Design Bureau - Asian X-Plane 12 Flight Course 737-400 liveries featuring Solaseed Air Inc (JP), with JAL Transoceanic 737-400 and Korean carriers planned next.">
+    <meta name="description" content="OKB-1 Creative Design Bureau - Asian X-Plane 12 Flight Course 737-400 liveries featuring Solaseed Air Inc (JP) and JAL Transoceanic (JP).">
     <meta name="keywords" content="X-Plane 12 Asia 737-400 livery, Flight Course 737-400 Asia, Solaseed Air livery, Solaseed Air Inc, JAL Transoceanic, OKB-1">
     <meta name="author" content="OKB-1 Creative Design Bureau">
     <!-- Open Graph / Social Media Preview Tags -->
     <meta property="og:title" content="Asian 737-400 Liveries | OKB-1 Creative Design Bureau">
-    <meta property="og:description" content="X-Plane 12 liveries for the Flight Course 737-400 across Asian operators, starting with Solaseed Air Inc.">
+    <meta property="og:description" content="X-Plane 12 liveries for the Flight Course 737-400 across Asian operators: Solaseed Air Inc and JAL Transoceanic.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/asia/asian_livery.html">
 
@@ -29,7 +29,7 @@
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Asian Flight Course 737-400 Liveries — OKB-1 Creative Design Bureau",
-      "description": "X-Plane 12 liveries for the Flight Course 737-400 featuring Asian carriers, starting with Solaseed Air Inc.",
+      "description": "X-Plane 12 liveries for the Flight Course 737-400 featuring Asian carriers: Solaseed Air Inc and JAL Transoceanic.",
       "url": "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/asia/asian_livery.html",
       "provider": {
         "@type": "Organization",
@@ -360,6 +360,12 @@
             border-color: rgba(34, 197, 94, 0.3);
         }
 
+        .badge-planned {
+            background-color: rgba(148, 163, 184, 0.15);
+            color: var(--text-secondary);
+            border-color: rgba(148, 163, 184, 0.3);
+        }
+
         .reg-list {
             display: flex;
             flex-wrap: wrap;
@@ -455,12 +461,13 @@
         <p class="subtitle">X-Plane 12 &bull; Flight Course 737-400</p>
         <h1>Asian Airlines Liveries</h1>
         <p class="bio">
-            Asian Boeing 737-400 and Classic liveries for X-Plane 12—starting with Solaseed Air Inc, with JAL Transoceanic 737-400 and a Korean carrier queued for future updates.
+            Asian Boeing 737-400 and Classic liveries for X-Plane 12—featuring Solaseed Air Inc and JAL Transoceanic, with Korean carriers queued for future updates.
         </p>
     </header>
 
     <nav class="airline-nav" aria-label="Asian Airlines">
         <a href="#solaseed" class="airline-pill">1. Solaseed Air Inc (JP)</a>
+        <a href="#jal-transoceanic" class="airline-pill">2. JAL Transoceanic (JP)</a>
     </nav>
 
     <main>
@@ -481,7 +488,7 @@
             <div class="featured-body">
                 <span class="badge badge-open">4 Screenshots &bull; PWYW on Gumroad</span>
                 <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1.1rem;">
-                    Browse in-sim screenshots across our Asian 737-400 paint set—currently powered by the <code>img_solaseed-air</code> roll while JAL Transoceanic and Korean carrier sets are being added.
+                    Browse in-sim screenshots across our Asian 737-400 paint set—powered by <code>livery_asian_roll.js</code>.
                 </p>
                 <div class="btn-group" style="max-width: 520px;">
                     <a href="../FC-737-400.html" class="btn btn-secondary">Back to Region Index</a>
@@ -526,6 +533,40 @@
                     </div>
                 </div>
             </article>
+
+            <!-- 2. JAL Transoceanic -->
+            <article class="airline-showcase-card" id="jal-transoceanic">
+                <div class="featured-dropzone" id="jal-showcase-dropzone">
+                    <button class="carousel-nav-btn prev" id="jal-prev" style="display: none;" aria-label="Previous JAL Transoceanic screenshot">&#10094;</button>
+                    <button class="carousel-nav-btn next" id="jal-next" style="display: none;" aria-label="Next JAL Transoceanic screenshot">&#10095;</button>
+                    <div class="carousel-caption-bar" id="jal-caption" style="display: none;">Loading JAL Transoceanic preview...</div>
+                    <div class="carousel-counter" id="jal-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="jal-track"></div>
+                    <div class="dropzone-text" id="jal-text">
+                        <span>JAL Transoceanic (Japan)</span>
+                        Add <code>./img_jal-transoceanic/livery_jal_roll.js</code> (or update the import) to enable this gallery.
+                    </div>
+                </div>
+                <div class="featured-body">
+                    <div class="airline-header-row">
+                        <div>
+                            <span class="badge badge-planned">Queued &bull; Roll Pending</span>
+                            <h3>2. JAL Transoceanic</h3>
+                        </div>
+                        <span class="nation-tag">NATION // JAPAN (JP)</span>
+                    </div>
+                    <p style="color: var(--text-secondary); font-size: 0.92rem;">
+                        Japan Transocean Air / JAL Transoceanic Boeing 737-400 livery set for X-Plane 12 island-hopper and domestic trunk operations.
+                    </p>
+                    <div class="reg-list">
+                        <span class="reg-pill">JTA / JAL Transoceanic</span>
+                        <span class="reg-pill">Flight Course 737-400</span>
+                    </div>
+                    <div class="btn-group" style="max-width: 340px;">
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Gumroad Hangar &rarr;</a>
+                    </div>
+                </div>
+            </article>
         </div>
 
         <section class="info-box">
@@ -550,7 +591,7 @@
 </script>
 
 <script type="module">
-    import { image_container as solaseedData } from './img_solaseed-air/livery_solaseed-air_roll.js';
+    import { image_container as asianData } from './img_asian/livery_asian_roll.js';
 
     function initShowcaseCarousel(prefix, data, staggerDelayMs = 0) {
         if (!Array.isArray(data) || data.length === 0) return;
@@ -645,8 +686,14 @@
         update();
     }
 
-    initShowcaseCarousel('asia', solaseedData, 0);
-    initShowcaseCarousel('solaseed', solaseedData, 800);
+    initShowcaseCarousel('asia', asianData, 0);
+    initShowcaseCarousel('solaseed', asianData, 800);
+
+    import('./img_jal-transoceanic/livery_jal_roll.js')
+        .then(({ image_container: jalData }) => {
+            initShowcaseCarousel('jal', jalData, 1600);
+        })
+        .catch(() => {});
 </script>
 
 </body>
