@@ -4,10 +4,6 @@ export const image_container = [
     url: new URL("./Solaseed%20Air%20Flight%20Course%20737-400%20X-Plane%2012%20Livery.png", import.meta.url).href
   },
   {
-    name: "Solaseed Air Inc Flight Course 737-400 in X-Plane 12",
-    url: new URL("./Solaseed%20Air%20Inc%20Flight%20Course%20737-400%20in%20X-Plane%2012.png", import.meta.url).href
-  },
-  {
     name: "SolaseedAir Flight Course 737 Classic XP-12",
     url: new URL("./SolaseedAir%20Flight%20Course%20737%20Classic%20XP-12.png", import.meta.url).href
   },
