@@ -328,6 +328,16 @@
             margin-bottom: 0.25rem;
         }
 
+        .airline-showcase-card h3 a {
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .airline-showcase-card h3 a:hover {
+            color: var(--accent-color);
+        }
+
         .nation-tag {
             background-color: #080c14;
             border: 1px solid var(--border-color);
@@ -483,7 +493,7 @@
             <div class="featured-body">
                 <span class="badge badge-open">22 Screenshots &bull; PWYW on Gumroad</span>
                 <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1.1rem;">
-                    Browse in-sim screenshots across our Southeast Asian 737-400 paint set—powered by <code>livery_sea_roll.js</code> across Adam Air, Batavia Air, and Mandala Airlines.
+                    Browse in-sim screenshots across our Southeast Asian 737-400 paint set—powered by <code>./img_sea/livery_sea_roll.js</code> across Adam Air, Batavia Air, and Mandala Airlines.
                 </p>
                 <div class="btn-group" style="max-width: 520px;">
                     <a href="../FC-737-400.html" class="btn btn-secondary">Back to Region Index</a>
@@ -511,7 +521,7 @@
                     <div class="airline-header-row">
                         <div>
                             <span class="badge badge-open">Active &bull; XP-12 Mod</span>
-                            <h3>1. Adam Air</h3>
+                            <h3><a href="./img_adam-air/AdamAir.html">1. Adam Air &rarr;</a></h3>
                         </div>
                         <span class="nation-tag">NATION // INDONESIA (ID)</span>
                     </div>
@@ -523,8 +533,9 @@
                         <span class="reg-pill">PK-KKY</span>
                         <span class="reg-pill">XP-12 Mod</span>
                     </div>
-                    <div class="btn-group" style="max-width: 340px;">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Pack (PWYW) &rarr;</a>
+                    <div class="btn-group" style="max-width: 560px;">
+                        <a href="./img_adam-air/AdamAir.html" class="btn btn-primary">View Adam Air Page &rarr;</a>
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Pack (PWYW) &rarr;</a>
                     </div>
                 </div>
             </article>
@@ -546,7 +557,7 @@
                     <div class="airline-header-row">
                         <div>
                             <span class="badge badge-open">Active &bull; Blue &amp; White</span>
-                            <h3>2. Batavia Air</h3>
+                            <h3><a href="./img_batavia-air/Batavia-Air.html">2. Batavia Air &rarr;</a></h3>
                         </div>
                         <span class="nation-tag">NATION // INDONESIA (ID)</span>
                     </div>
@@ -558,8 +569,9 @@
                         <span class="reg-pill">Batavia White</span>
                         <span class="reg-pill">XP-12 Mod</span>
                     </div>
-                    <div class="btn-group" style="max-width: 340px;">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Pack (PWYW) &rarr;</a>
+                    <div class="btn-group" style="max-width: 560px;">
+                        <a href="./img_batavia-air/Batavia-Air.html" class="btn btn-primary">View Batavia Air Page &rarr;</a>
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Pack (PWYW) &rarr;</a>
                     </div>
                 </div>
             </article>
@@ -581,7 +593,7 @@
                     <div class="airline-header-row">
                         <div>
                             <span class="badge badge-open">Active &bull; Current &amp; Legacy</span>
-                            <h3>3. Mandala Airlines</h3>
+                            <h3><a href="./img_mandala/Mandala.html">3. Mandala Airlines &rarr;</a></h3>
                         </div>
                         <span class="nation-tag">NATION // INDONESIA (ID)</span>
                     </div>
@@ -593,8 +605,9 @@
                         <span class="reg-pill">Legacy PK-RIH</span>
                         <span class="reg-pill">XP-12 Mod</span>
                     </div>
-                    <div class="btn-group" style="max-width: 340px;">
-                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Pack (PWYW) &rarr;</a>
+                    <div class="btn-group" style="max-width: 560px;">
+                        <a href="./img_mandala/Mandala.html" class="btn btn-primary">View Mandala Page &rarr;</a>
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Pack (PWYW) &rarr;</a>
                     </div>
                 </div>
             </article>
@@ -625,7 +638,7 @@
     import { image_container as seaData } from './img_sea/livery_sea_roll.js';
     import { image_container as adamAirData } from './img_adam-air/livery_adam-air_roll.js';
     import { image_container as bataviaAirData } from './img_batavia-air/livery_batavia-air_roll.js';
-    import { image_container as mandalaData } from './img_mandala/livery_mandala_roll.js';
+    import { image_container as mandalaData } from './img_mandala/livery_mandala-air_roll.js';
 
     function initShowcaseCarousel(prefix, data, staggerDelayMs = 0) {
         if (!Array.isArray(data) || data.length === 0) return;
