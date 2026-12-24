@@ -11,7 +11,7 @@
     <meta property="og:title" content="Hooters Air Boeing 737-400 Livery Pack | OKB-1 Creative Design Bureau">
     <meta property="og:description" content="Hooters Air fleet livery for the Flight Course 737-400 in X-Plane 12: N380WL.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/na/img_hooters-air/hooters-air.html">
+    <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/na/img_hooters-air/HootersAir.html">
 
     <!-- MODULAR FAVICON INJECTOR -->
     <script type="module">
@@ -30,7 +30,7 @@
       "@type": "CollectionPage",
       "name": "Hooters Air Boeing 737-400 Livery Pack — OKB-1 Creative Design Bureau",
       "description": "X-Plane 12 liveries for the Flight Course 737-400 featuring Hooters Air registration N380WL.",
-      "url": "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/na/img_hooters-air/hooters-air.html",
+      "url": "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/na/img_hooters-air/HootersAir.html",
       "provider": {
         "@type": "Organization",
         "name": "OKB-1 Creative Design Bureau"
@@ -465,9 +465,9 @@
     </nav>
 
     <main>
-        <h2 class="section-heading">Hooters Air Fleet Showcase</h2>
+        <h2 class="section-heading">North America / US Fleet Showcase</h2>
 
-        <section class="featured-box" aria-label="Hooters Air Fleet Preview Carousel">
+        <section class="featured-box" aria-label="North America Fleet Preview Carousel">
             <div class="featured-dropzone" id="hooters-all-showcase-dropzone">
                 <button class="carousel-nav-btn prev" id="hooters-all-prev" style="display: none;" aria-label="Previous screenshot">&#10094;</button>
                 <button class="carousel-nav-btn next" id="hooters-all-next" style="display: none;" aria-label="Next screenshot">&#10095;</button>
@@ -475,14 +475,14 @@
                 <div class="carousel-counter" id="hooters-all-counter" style="display: none;">1 / 1</div>
                 <div class="carousel-track" id="hooters-all-track"></div>
                 <div class="dropzone-text" id="hooters-all-text">
-                    <span>Hooters Air Fleet Gallery (N380WL)</span>
+                    <span>North America Fleet Gallery</span>
                     Loading X-Plane 12 screenshots...
                 </div>
             </div>
             <div class="featured-body">
-                <span class="badge badge-open">1 Airframe &bull; 4 Screenshots &bull; PWYW on Gumroad</span>
+                <span class="badge badge-open">US / NA Roll &bull; PWYW on Gumroad</span>
                 <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1.1rem;">
-                    Hooters Air package for the Flight Course 737-400 in X-Plane 12, covering <strong>N380WL</strong>.
+                    Full North America / US Flight Course 737-400 showcase roll from <code>../img_na/livery_na_roll.js</code>.
                 </p>
                 <div class="btn-group" style="max-width: 520px;">
                     <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Hooters Air Pack (PWYW) &rarr;</a>
@@ -552,6 +552,7 @@
 </script>
 
 <script type="module">
+    import { image_container as naData } from '../img_na/livery_na_roll.js';
     import { image_container as hootersData } from './livery_hooters-air_roll.js';
 
     function initShowcaseCarousel(prefix, data, staggerDelayMs = 0) {
@@ -647,8 +648,8 @@
         update();
     }
 
-    initShowcaseCarousel('hooters-all', hootersData, 0);
-    initShowcaseCarousel('n380wl', hootersData.filter(item => item.name && item.name.includes('N380WL')), 600);
+    initShowcaseCarousel('hooters-all', naData, 0);
+    initShowcaseCarousel('n380wl', hootersData, 600);
 </script>
 
 </body>
