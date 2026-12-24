@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- SEO & Metadata -->
-    <meta name="description" content="OKB-1 Creative Design Bureau - Asian X-Plane 12 Flight Course 737-400 liveries featuring Solaseed Air Inc (JP) and JAL Transoceanic (JP).">
-    <meta name="keywords" content="X-Plane 12 Asia 737-400 livery, Flight Course 737-400 Asia, Solaseed Air livery, Solaseed Air Inc, JAL Transoceanic, OKB-1">
+    <meta name="description" content="OKB-1 Creative Design Bureau - Asian X-Plane 12 Flight Course 737-400 liveries including Solaseed Air (Japan), with JAL Transoceanic queued.">
+    <meta name="keywords" content="X-Plane 12 Asia 737-400 livery, Flight Course 737-400 Asia, Solaseed Air 737 livery, Japan 737 Classic livery, OKB-1">
     <meta name="author" content="OKB-1 Creative Design Bureau">
     <!-- Open Graph / Social Media Preview Tags -->
     <meta property="og:title" content="Asian 737-400 Liveries | OKB-1 Creative Design Bureau">
-    <meta property="og:description" content="X-Plane 12 liveries for the Flight Course 737-400 across Asian operators: Solaseed Air Inc and JAL Transoceanic.">
+    <meta property="og:description" content="X-Plane 12 liveries for the Flight Course 737-400 across Asian operators: Solaseed Air (JP).">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/asia/asian_livery.html">
 
@@ -29,7 +29,7 @@
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Asian Flight Course 737-400 Liveries — OKB-1 Creative Design Bureau",
-      "description": "X-Plane 12 liveries for the Flight Course 737-400 featuring Asian carriers: Solaseed Air Inc and JAL Transoceanic.",
+      "description": "X-Plane 12 liveries for the Flight Course 737-400 featuring Solaseed Air (Japan).",
       "url": "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/asia/asian_livery.html",
       "provider": {
         "@type": "Organization",
@@ -328,6 +328,16 @@
             margin-bottom: 0.25rem;
         }
 
+        .airline-showcase-card h3 a {
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .airline-showcase-card h3 a:hover {
+            color: var(--accent-color);
+        }
+
         .nation-tag {
             background-color: #080c14;
             border: 1px solid var(--border-color);
@@ -448,36 +458,40 @@
             <a href="../../livery.html" class="back-link">&larr; Livery Bay</a>
             <a href="../../../index.html" class="back-link">&larr; Main Hangar</a>
         </div>
-        <span style="color: var(--text-secondary); font-size: 0.82rem;">REGION // ASIA (AS)</span>
+        <span style="color: var(--text-secondary); font-size: 0.82rem;">REGION // ASIA</span>
     </div>
 
     <header>
         <p class="subtitle">X-Plane 12 &bull; Flight Course 737-400</p>
         <h1>Asian Airlines Liveries</h1>
         <p class="bio">
-            Asian Boeing 737-400 and Classic liveries for X-Plane 12—featuring Solaseed Air Inc and JAL Transoceanic, with additional Asian operators queued next.
+            Asian Boeing 737-400 liveries for X-Plane 12—starting with Solaseed Air (Japan), with JAL Transoceanic 737-400 queued for future releases.
         </p>
     </header>
 
     <nav class="airline-nav" aria-label="Asian Airlines">
-        <a href="#solaseed" class="airline-pill">1. Solaseed Air Inc (JP)</a>
+        <a href="#solaseed-air" class="airline-pill">1. Solaseed Air (JP)</a>
     </nav>
 
     <main>
         <h2 class="section-heading">Asia Livery Showcase</h2>
 
-        <section class="featured-box" aria-label="Asian Livery Preview Carousel">
+        <section class="featured-box" aria-label="Asia Livery Preview Carousel">
             <div class="featured-dropzone" id="asia-showcase-dropzone">
                 <button class="carousel-nav-btn prev" id="asia-prev" style="display: none;" aria-label="Previous screenshot">&#10094;</button>
                 <button class="carousel-nav-btn next" id="asia-next" style="display: none;" aria-label="Next screenshot">&#10095;</button>
                 <div class="carousel-caption-bar" id="asia-caption" style="display: none;">Loading preview...</div>
                 <div class="carousel-counter" id="asia-counter" style="display: none;">1 / 1</div>
                 <div class="carousel-track" id="asia-track"></div>
+                <div class="dropzone-text" id="asia-text">
+                    <span>Asia Showcase</span>
+                    Loading Asia livery gallery...
+                </div>
             </div>
             <div class="featured-body">
                 <span class="badge badge-open">PWYW on Gumroad</span>
                 <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1.1rem;">
-                    Browse in-sim screenshots across our Asian 737-400 paint set—powered by <code>./img_solaseed-air/livery_solaseed-air_roll.js</code>.
+                    Browse in-sim screenshots across our Asian 737-400 paint set—powered by <code>./img_asian/livery_asian_roll.js</code>.
                 </p>
                 <div class="btn-group" style="max-width: 520px;">
                     <a href="../FC-737-400.html" class="btn btn-secondary">Back to Region Index</a>
@@ -488,10 +502,164 @@
         <h2 class="section-heading">Asian Airlines — Showcases</h2>
 
         <div class="airline-stack">
-            <!-- 1. Solaseed Air Inc -->
-            <article class="airline-showcase-card" id="solaseed">
+            <!-- 1. Solaseed Air -->
+            <article class="airline-showcase-card" id="solaseed-air">
                 <div class="featured-dropzone" id="solaseed-showcase-dropzone">
                     <button class="carousel-nav-btn prev" id="solaseed-prev" style="display: none;" aria-label="Previous Solaseed Air screenshot">&#10094;</button>
                     <button class="carousel-nav-btn next" id="solaseed-next" style="display: none;" aria-label="Next Solaseed Air screenshot">&#10095;</button>
                     <div class="carousel-caption-bar" id="solaseed-caption" style="display: none;">Loading Solaseed Air preview...</div>
-                    <div class="carousel
+                    <div class="carousel-counter" id="solaseed-counter" style="display: none;">1 / 1</div>
+                    <div class="carousel-track" id="solaseed-track"></div>
+                    <div class="dropzone-text" id="solaseed-text">
+                        <span>Solaseed Air (Japan)</span>
+                        Loading Solaseed Air livery gallery...
+                    </div>
+                </div>
+                <div class="featured-body">
+                    <div class="airline-header-row">
+                        <div>
+                            <span class="badge badge-open">Active</span>
+                            <h3><a href="./img_solaseed-air/solaseed-air.html">1. Solaseed Air &rarr;</a></h3>
+                        </div>
+                        <span class="nation-tag">NATION // JAPAN (JP)</span>
+                    </div>
+                    <p style="color: var(--text-secondary); font-size: 0.92rem;">
+                        Japanese regional Boeing 737-400 livery for the Flight Course airframe in X-Plane 12, powered by <code>./img_solaseed-air/livery_solaseed-air_roll.js</code>.
+                    </p>
+                    <div class="reg-list">
+                        <span class="reg-pill">Solaseed Air</span>
+                        <span class="reg-pill">Boeing 737-400</span>
+                        <span class="reg-pill">X-Plane 12</span>
+                    </div>
+                    <div class="btn-group" style="max-width: 560px;">
+                        <a href="./img_solaseed-air/solaseed-air.html" class="btn btn-primary">View Solaseed Air Page &rarr;</a>
+                        <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Pack (PWYW) &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <section class="info-box">
+            <h2 class="section-heading" style="border: none; padding: 0; margin-bottom: 0.75rem;">Distribution &amp; Support</h2>
+            <p style="margin-bottom: 0.85rem;">
+                Distributed under a non-commercial use model. Coffee money tips and "Pay as You Want" support are deeply appreciated.
+            </p>
+            <div class="btn-group" style="max-width: 440px;">
+                <a href="https://ko-fi.com/okb1creativedesignbureau" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Support on Ko-fi</a>
+                <a href="../FC-737-400.html" class="btn btn-secondary">Flight Course 737-400 Info</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="copyright-year">2026</span> OKB-1 Creative Design Bureau. All rights reserved.</p>
+    </footer>
+</div>
+
+<script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+</script>
+
+<script type="module">
+    import { image_container as asiaData } from './img_asian/livery_asian_roll.js';
+    import { image_container as solaseedData } from './img_solaseed-air/livery_solaseed-air_roll.js';
+
+    function initShowcaseCarousel(prefix, data, staggerDelayMs = 0) {
+        if (!Array.isArray(data) || data.length === 0) return;
+
+        const track = document.getElementById(`${prefix}-track`);
+        const fallbackText = document.getElementById(`${prefix}-text`);
+        const prevBtn = document.getElementById(`${prefix}-prev`);
+        const nextBtn = document.getElementById(`${prefix}-next`);
+        const counter = document.getElementById(`${prefix}-counter`);
+        const caption = document.getElementById(`${prefix}-caption`);
+        const dropzone = document.getElementById(`${prefix}-showcase-dropzone`);
+
+        if (!track) return;
+
+        track.innerHTML = '';
+        if (fallbackText) fallbackText.style.display = 'none';
+
+        data.forEach((item, idx) => {
+            const slide = document.createElement('div');
+            slide.className = 'carousel-slide';
+            const img = document.createElement('img');
+            img.src = item.url;
+            img.alt = item.name
+                ? `${item.name} — Flight Course 737-400 Livery Preview ${idx + 1}`
+                : `${prefix.toUpperCase()} 737-400 Livery Preview ${idx + 1}`;
+            slide.appendChild(img);
+            track.appendChild(slide);
+        });
+
+        let currentIdx = 0;
+        const total = data.length;
+        let autoScrollTimer = null;
+        const AUTO_SCROLL_INTERVAL = 4200;
+
+        const update = () => {
+            track.style.transform = `translateX(-${currentIdx * 100}%)`;
+            if (counter) counter.textContent = `${currentIdx + 1} / ${total}`;
+            if (caption) {
+                caption.style.display = 'block';
+                caption.textContent = data[currentIdx].name || `Livery Preview ${currentIdx + 1}`;
+            }
+        };
+
+        const goNext = () => {
+            currentIdx = (currentIdx === total - 1) ? 0 : currentIdx + 1;
+            update();
+        };
+
+        const goPrev = () => {
+            currentIdx = (currentIdx === 0) ? total - 1 : currentIdx - 1;
+            update();
+        };
+
+        const stopAutoScroll = () => {
+            if (autoScrollTimer) {
+                clearInterval(autoScrollTimer);
+                autoScrollTimer = null;
+            }
+        };
+
+        const startAutoScroll = () => {
+            if (total <= 1) return;
+            stopAutoScroll();
+            autoScrollTimer = setInterval(goNext, AUTO_SCROLL_INTERVAL);
+        };
+
+        if (total > 1 && prevBtn && nextBtn) {
+            prevBtn.style.display = 'flex';
+            nextBtn.style.display = 'flex';
+            if (counter) counter.style.display = 'block';
+
+            prevBtn.onclick = (e) => {
+                e.stopPropagation();
+                goPrev();
+                startAutoScroll();
+            };
+
+            nextBtn.onclick = (e) => {
+                e.stopPropagation();
+                goNext();
+                startAutoScroll();
+            };
+
+            if (dropzone) {
+                dropzone.addEventListener('mouseenter', stopAutoScroll);
+                dropzone.addEventListener('mouseleave', startAutoScroll);
+            }
+
+            setTimeout(startAutoScroll, staggerDelayMs);
+        }
+
+        update();
+    }
+
+    initShowcaseCarousel('asia', asiaData, 0);
+    initShowcaseCarousel('solaseed', solaseedData, 800);
+</script>
+
+</body>
+</html>
