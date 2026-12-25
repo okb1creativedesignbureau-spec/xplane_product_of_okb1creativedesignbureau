@@ -468,7 +468,7 @@
     <main>
         <h2 class="section-heading" id="showcase">Asian Airlines Livery Showcase</h2>
 
-        <section class="featured-box" aria-label="Solaseed Air Preview Carousel">
+        <section class="featured-box" aria-label="Asian Airlines Preview Carousel">
             <div class="featured-dropzone" id="solaseed-hero-showcase-dropzone">
                 <button class="carousel-nav-btn prev" id="solaseed-hero-prev" style="display: none;" aria-label="Previous screenshot">&#10094;</button>
                 <button class="carousel-nav-btn next" id="solaseed-hero-next" style="display: none;" aria-label="Next screenshot">&#10095;</button>
@@ -476,14 +476,14 @@
                 <div class="carousel-counter" id="solaseed-hero-counter" style="display: none;">1 / 1</div>
                 <div class="carousel-track" id="solaseed-hero-track"></div>
                 <div class="dropzone-text" id="solaseed-hero-text">
-                    <span>Solaseed Air (Japan)</span>
+                    <span>Asian Airlines Fleet Gallery</span>
                     Loading X-Plane 12 screenshots...
                 </div>
             </div>
             <div class="featured-body">
                 <span class="badge badge-open">PWYW on Gumroad</span>
                 <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1.1rem;">
-                    Browse in-sim screenshots for Solaseed Air on the Flight Course 737-400—powered by <code>./livery_solaseed-air_roll.js</code>.
+                    Browse in-sim screenshots across the Asian fleet on the Flight Course 737-400—powered by <code>../img_asian/livery_asian_roll.js</code> (with fallback to <code>./livery_solaseed-air_roll.js</code>).
                 </p>
                 <div class="btn-group" style="max-width: 520px;">
                     <a href="https://okb1creativedesignbureau.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Pack (PWYW) &rarr;</a>
@@ -554,6 +554,7 @@
 
 <script type="module">
     import { image_container as solaseedData } from './livery_solaseed-air_roll.js';
+    import { image_container as asianData } from '../img_asian/livery_asian_roll.js';
 
     function initShowcaseCarousel(prefix, data, staggerDelayMs = 0) {
         if (!Array.isArray(data) || data.length === 0) return;
@@ -648,7 +649,8 @@
         update();
     }
 
-    initShowcaseCarousel('solaseed-hero', solaseedData, 0);
+    const heroData = (Array.isArray(asianData) && asianData.length > 0) ? asianData : solaseedData;
+    initShowcaseCarousel('solaseed-hero', heroData, 0);
     initShowcaseCarousel('solaseed', solaseedData, 800);
 </script>
 
