@@ -350,7 +350,6 @@ URLS_TO_UPDATE = [
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/sea/img_mandala/FC%20B734%20Mandala%20Indonesia%20Livery.png",
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/livery/FC-737-400/sea/img_mandala/Flight%20Course%20737-400%20Mandala%20Indonesia%20Livery.png",
 
-
 ]
 
 def notify_google():
