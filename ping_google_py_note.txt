@@ -46,7 +46,7 @@ URLS_TO_UPDATE = [
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/raw_ortho.html",
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/europe_raw/europe_ortho_raw.html",
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/europe_raw/DE/DE1/DE1.html",
-"https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/europe_raw/DE/DE.html
+"https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/europe_raw/DE/DE.html",
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/europe_raw/DE/Berlin-Brandenburg/Berlin-Brandenburg.html",
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/europe_raw/DE/Berlin-Brandenburg/staaken_1928.html",
 "https://okb1creativedesignbureau-spec.github.io/xplane_product_of_okb1creativedesignbureau/raw/europe_raw/DE/Berlin-Brandenburg/DE-0013_1928.html",
